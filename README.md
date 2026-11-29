@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 13021)
+Total output lines: 495
+
 Warning: truncated output (original token count: 12124)
 Total output lines: 469
 
@@ -51,6 +54,11 @@ Total output lines: 620
 #### 11月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 11-28 | [MAGI-2 × Kling 4.0｜AI 影像奇觀 01：貼地追車，鏡頭闖進異世界（原聲）](episodes/2026-11/V-MnUCNlVlk.md) | 3:01 |
+| 11-28 | [MAGI-2 × Seedance 2.5｜下一個鏡頭接得上嗎？原聲樣片集](episodes/2026-11/GuZi1kKkHUQ.md) | 2:29 |
+| 11-28 | [Inkling 2 Mini × Qwen 3.8 27B｜手機能交檔嗎？](episodes/2026-11/OwCxhAQPhYA.md) | 9:42 |
+| 11-28 | [GigaChat 4 實錄｜馬力歐、3D 列印與 AI 加密傳聞的證據](episodes/2026-11/eoxAE1mQHGA.md) | 9:25 |
+| 11-28 | [GLM 5.5 × Kimi K4｜要等新模型才開工嗎？我用六張工單試出一條退路](episodes/2026-11/tZS6qFWO2pU.md) | 9:21 |
 | 11-27 | [Claude Opus 5.6？AI 簡報做完還能改嗎｜單頁交接實錄](episodes/2026-11/EEQt2z3kTCA.md) | 8:46 |
 | 11-26 | [OpenBot 週報敢自動寄？工單先交草稿，寄出前誰點頭](episodes/2026-11/LF18wIJzgdc.md) | 9:23 |
 | 11-26 | [Microsoft Teams 智慧來電代接 × 逐段口譯｜電話接了，下一步誰負責？](episodes/2026-11/M9KtHQCH1nM.md) | 8:44 |
@@ -124,248 +132,7 @@ Total output lines: 620
 | 10-30 | [Claude做科研，进展到底在哪？三项研发案例与OpenAI研究 &#124; AI Research](episodes/2026-10/AERIqiddcSg.md) | 10:25 |
 | 10-29 | [Gemini 4 Carbon总榜第一，代码也赢了吗？&#124; Coding & Cost](episodes/2026-10/pip86wUfP8g.md) | 12:09 |
 | 10-28 | [八款AI视频同题样片：人物、动作与道具，差在哪？ &#124; AI Video Comparison](episodes/2026-10/_8wy92-j878.md) | 10:46 |
-| 10-28 | [Genie 4世界能改了？下雪、变猫、机器人模拟，下一步接得住吗 &#124; Interactive AI Worlds](episodes/2026-10/9vI1UNu4wZE.md) | 10:27 |
-| 10-28 | [Atlas能上班了吗？从自主搬运到训练、手部与维修 &#124; Atlas Goes to Work?](episodes/2026-10/_vF6XGQ3suE.md) | 9:47 |
-| 10-27 | [AI便宜了，活能干好吗？12GB显卡与Agent的使用账 &#124; Cheap AI, Real Work?](episodes/2026-10/BXOIJDP6lBw.md) | 11:21 |
-| 10-27 | [AI把模型拆开，就能少返工？读 FlexPart 先算这几笔账](episodes/2026-10/0bjp1kTeGpg.md) | 4:46 |
-| 10-27 | [GPT-6.1 Terra 便宜了：电脑里的哪一步值得先交给它？ &#124; What Comes Next?](episodes/2026-10/J83yWCsozIo.md) | 11:33 |
-| 10-27 | [SharePoint：文件发给客户，意见怎么回来？&#124; Document Handoff & Review](episodes/2026-10/7NWgQ8vDHlM.md) | 8:46 |
-| 10-27 | [Windows Autopatch：补丁发了，哪台真正装好？&#124; Which Devices Actually Updated?](episodes/2026-10/ZhpEzNN-8OQ.md) | 8:32 |
-| 10-26 | [Copilot Studio 查到26个连接，就查完了？&#124; CLI + MCP](episodes/2026-10/lW0L4Mgs6UM.md) | 10:04 |
-| 10-26 | [OneDrive电脑满了别急着删：省空间、共享和找回文件 &#124; OneDrive Practical Guide: Space, Sharing and Recovery](episodes/2026-10/529J4Chjg6o.md) | 10:34 |
-| 10-25 | [Cursor能操作手机，Claude会等任务：AI动手后谁验结果？ &#124; AI Acts—Who Checks?](episodes/2026-10/0ZJF_vmySVs.md) | 8:53 |
-| 10-25 | [Copilot Studio：Agent做好了，同事怎么接手？&#124; From Agent to Team Workflow](episodes/2026-10/2oqWZ539EqU.md) | 10:27 |
-| 10-25 | [微软 Skill Recorder：录一遍，AI就会了吗？&#124; Record Once, Reuse a Skill?](episodes/2026-10/VCFSe0UCi5M.md) | 10:05 |
-| 10-25 | [没刷机也没升级：我用 AI 给安卓5老电视换了个首页](episodes/2026-10/1K3fVbbBeQg.md) | 3:53 |
-| 10-25 | [Copilot Studio Agent 系列 05/05｜设备借用：确认登记、异常测试与交接](episodes/2026-10/0di83rTyEow.md) | 10:44 |
-| 10-25 | [Copilot Studio Agent 系列 04/05｜待办查询与提醒：查清单、跑定时、核对收件](episodes/2026-10/aHIMOJ8ZCMA.md) | 12:16 |
-| 10-25 | [Copilot Studio Agent 系列 03/05｜办公申请确认后写入清单，返回真实编号](episodes/2026-10/T-KbmUbzCOM.md) | 9:23 |
-| 10-25 | [Copilot Studio Agent 系列 02/05｜用 Agent Builder 把会议记录整理成行动清单（配乐版）](episodes/2026-10/JPLZ_PTLLxY.md) | 8:02 |
-| 10-25 | [Copilot Studio Agent 系列 01/05｜用 Agent Builder 创建办公指南助理（配乐版）](episodes/2026-10/6_5213cvu3s.md) | 4:55 |
-| 10-24 | [Kimi K3.1 Pro作品很漂亮，游戏和3D真能接着用？ &#124; From Demos to Usable Work](episodes/2026-10/jb9WKcArVKM.md) | 9:19 |
-| 10-24 | [AI接活了，真做完了吗？OpenAI dot、Codex与企业Agent &#124; From Tasks to Checkable Results](episodes/2026-10/wzrxdi5dHV8.md) | 9:11 |
-| 10-24 | [AI建模真打出来了：Kimi K3.1 的灯具、游戏与修错 &#124; From 3D Models to Prints](episodes/2026-10/sAGY6P7EQmQ.md) | 9:06 |
-| 10-24 | [AI接到任务，异常谁接手？ &#124; Copilot Studio Harnesses](episodes/2026-10/iU3gxyCBZcw.md) | 10:39 |
-| 10-23 | [Windows 11新版照片值得换吗？找照片、修图到保存 &#124; New Photos App](episodes/2026-10/ONa77ZySrmA.md) | 10:17 |
-| 10-23 | [AI造的火车，真能开？｜从3D演示看交互 &#124; Can an AI-Built Train Really Run?](episodes/2026-10/3xb76uPejy0.md) | 10:10 |
-| 10-23 | [Kimi K3.1亮相之后：做出世界，还能接着改吗？｜Beyond the Teaser](episodes/2026-10/1lxW8jx4jcw.md) | 10:26 |
-| 10-23 | [同事一句话，AI接着改：ChatGPT dots 能持续跟进吗？&#124; Goals to Updates](episodes/2026-10/LjgabqH1yMM.md) | 10:07 |
-| 10-23 | [表格变成网页，SharePoint这次能接着改吗？ &#124; SharePoint HTML Pages](episodes/2026-10/gyU5d4yuSQQ.md) | 8:53 |
-| 10-23 | [AI帮你挑好了，订单还得自己看｜OpenAI购物Agent &#124; AI Shopping: Check the Cart](episodes/2026-10/yMvpVgCXYYU.md) | 9:44 |
-| 10-23 | [功夫机器人 TOP5：我最想回看的五段动作 &#124; Kung Fu Robots: My Top 5 Moments](episodes/2026-10/d91TJ6ge6ks.md) | 8:52 |
-| 10-22 | [作者花20分钟做个柑橘，值吗？&#124; AI Demos: What Comes Next?](episodes/2026-10/ns1H0s3HQms.md) | 10:48 |
-| 10-22 | [AI报告做完，想改一句怎么办？OneDrive + Copilot &#124; Edit, Collaborate & Share](episodes/2026-10/Iwlyw6DOCKo.md) | 11:20 |
-| 10-22 | [公司资料，AI怎么找？微软 Work IQ Retrieve 解读 &#124; Work IQ Retrieve Explained](episodes/2026-10/KRxkcrDIUM4.md) | 10:35 |
-| 10-21 | [Gemini Carbon新线索，Qwen/Kimi在路上？&#124; AI Model News](episodes/2026-10/TB2gJ4es47Y.md) | 11:21 |
-| 10-21 | [先砍token，AI真的更省钱？微软Model Router与Agent Optimizer &#124; Cheaper AI Agents?](episodes/2026-10/LPwEgCfJ8M4.md) | 12:40 |
-| 10-20 | [Meta 开放模型，真能干活？从画图到改坏文件 &#124; Muse Spark Open](episodes/2026-10/M2LahYRwORo.md) | 11:02 |
-| 10-20 | [MiniMax 新模型真省钱？先看城市、锦鲤池和账单 &#124; AI News & Demos](episodes/2026-10/CBNO2KKGgV4.md) | 9:44 |
-| 10-20 | [做给 AI 看，下次照着改？Copilot 录制技能与 Excel 规则 &#124; Teach Copilot Once?](episodes/2026-10/4lDbhyM_9kY.md) | 10:55 |
-| 10-19 | [这段超人动画，作者说靠代码做成？ &#124; Fable 5.5 Art in Motion](episodes/2026-10/e-v67JBwNDE.md) | 10:29 |
-| 10-19 | [神秘Aurora先画了两只猫：新模型值不值得等？ &#124; AI News](episodes/2026-10/IEoXwJG-wmg.md) | 9:04 |
-| 10-18 | [作者给我点了个赞｜《无路之路》The Pathless Path 阅读分享](episodes/2026-10/wVm5S0e7ZhI.md) | 5:23 |
-| 10-18 | [DeepSeek 1017：小店做活了，游戏能玩吗？&#124; Beautiful Scenes, Playable Games?](episodes/2026-10/0n_IkA0Pri8.md) | 9:09 |
-| 10-18 | [作者花5美元做出方块城堡？DeepSeek Flash1017 与同题作品 &#124; A $5 Voxel Castle?](episodes/2026-10/EV800XzL7MI.md) | 9:12 |
-| 10-18 | [Copilot 六项更新：操作录成技能，下次还要重来吗？ &#124; Six Updates, Less Starting Over](episodes/2026-10/i6T1CaeEaOE.md) | 10:44 |
-| 10-17 | [Muse Spark Open 游戏做出来了，真能玩吗？ &#124; Can You Play It?](episodes/2026-10/lVCL6eQ3YVM.md) | 9:20 |
-| 10-17 | [马斯克的飞天 Roadster：真的离地，能上路吗？](episodes/2026-10/IZ5qzZtKheQ.md) | 12:04 |
-| 10-16 | [AI 做完第一版，后面的活怎么接？｜Claude Code 新变化 &#124; After the First Draft](episodes/2026-10/ysLr-Zmrf2s.md) | 9:26 |
-| 10-14 | [Meta Muse Wonder：分数很猛，作品能用到哪一步？ &#124; Beyond the Scores](episodes/2026-10/n7O2cYGwxMI.md) | 10:14 |
-| 10-13 | [微软AI找到漏洞，接下来谁拍板？ &#124; Microsoft Perception: Who Approves the Next Step?](episodes/2026-10/4kf8vxHBAoc.md) | 9:11 |
-| 10-13 | [代码拍片到哪一步了？从作者短片到亲手操作3D作品 &#124; How Far Can Code Filmmaking Go? From Demos to Interactive 3D](episodes/2026-10/AJyU61pmmDY.md) | 10:18 |
-| 10-12 | [AI作品已经很好看，接着怎么改？从企鹅到动作镜头 &#124; Beautiful AI Work—What Would You Change Next?](episodes/2026-10/0sFuXGft0Z0.md) | 8:55 |
-| 10-12 | [Codex 会猜你下一句，AI 作品你选谁？｜AI Updates & Demos](episodes/2026-10/yguIUSgQdFc.md) | 10:09 |
-| 10-11 | [AI做完第一版，谁来接手？Qwen、Codex与Claude &#124; After the First Draft](episodes/2026-10/J3ArB8f0FRY.md) | 12:02 |
-| 10-11 | [Copilot写完第一版，同事怎么接着改？ &#124; Office in Copilot: What Happens After the First Draft?](episodes/2026-10/tVW_ipHTqkc.md) | 2:59 |
-| 10-10 | [方块世界真能玩？Fable 5.5 与 Gemini Carbon 传闻 &#124; Playable AI Worlds & Model Rumors](episodes/2026-10/zD2SmtS2nwM.md) | 4:03 |
-| 10-10 | [AI不只聊天了：Gemini接任务，GPT做交互，Claude改动画 &#124; Beyond Chat: AI at Work](episodes/2026-10/bYrdISLj87Q.md) | 8:32 |
-| 10-09 | [AI会写代码，缺的资料谁来补？Claude Code、Google和OpenAI演示解读 &#124; Beyond Code](episodes/2026-10/CZdgs_pW3VM.md) | 10:48 |
-| 10-08 | [AI能动手了，哪步真省钱？GPT-6、Windows本地模型与Haiku 5.5 &#124; AI News & Analysis](episodes/2026-10/P0ETYHP2IWg.md) | 10:27 |
-| 10-08 | [AI会干活了？Claude Code、OpenAI与Mistral演示 &#124; AI That Gets Work Done?](episodes/2026-10/ciKsq4x5LoU.md) | 8:37 |
-| 10-07 | [AI作品做出来，就能接着用？从宝塔游戏到Codex &#124; Beyond the Demo](episodes/2026-10/FQf9gjl29fo.md) | 5:24 |
-| 10-07 | [Copilot Studio把邮件接成流程：AI先审，人再批准 &#124; From Email to Approval](episodes/2026-10/iZ3E_5E9P9M.md) | 6:42 |
-| 10-06 | [GPT-Next是谁？先看宝塔，再看Codex提速 &#124; Demos & Codex](episodes/2026-10/jNVKo0KqgvE.md) | 4:02 |
-| 10-06 | [同样200美元，ChatGPT和Claude谁更值？｜Same $200, Better AI Value?](episodes/2026-10/LGaw2Iy_TVo.md) | 4:57 |
-| 10-06 | [Copilot做完第一版，还能接着改吗？ &#124; Copilot Beyond the First Draft: Can It Keep Editing?](episodes/2026-10/SXPqpNd5r8s.md) | 6:55 |
-| 10-05 | [读书之后，我更懂妈妈了｜《世界尽头的咖啡馆》The Why Cafe 读后感](episodes/2026-10/Owzw5Phzda4.md) | 9:24 |
-| 10-05 | [一张图走进3D，AI开始造整片世界｜3D AI News](episodes/2026-10/l5WtsClxLs4.md) | 8:00 |
-| 10-04 | [画风狂变，舞步还在：AI动画能接着讲故事吗？ &#124; Beyond the First Frame](episodes/2026-10/EowXwbmyWIw.md) | 6:52 |
-| 10-04 | [总觉得自己还不够好？我决定先完成这一期｜Start Before Perfect](episodes/2026-10/1nxS1ENKHmo.md) | 2:02 |
-| 10-04 | [Claude 作者展示：一句话做出三分钟文明动画？&#124; One Prompt, Three Minutes of Civilization](episodes/2026-10/ESPHv6GimD0.md) | 6:07 |
-| 10-03 | [MiniMax M3.1：游戏真能玩？从射击到桌面 &#124; Can AI Build a Playable Game?](episodes/2026-10/d3Oi1cfNykI.md) | 8:45 |
-| 10-03 | [Copilot 别只聊天：从资料到专用助手 &#124; Copilot: From Notes to Agents](episodes/2026-10/eVsTR91Za7s.md) | 10:38 |
-| 10-02 | [把每天三件小事，变成口袋里的冒险｜Life Quest on AI Passport](episodes/2026-10/zclnRmatV78.md) | 1:50 |
-| 10-02 | [AI演示惊艳，真把活干完了吗？｜Amazing Demos. Finished Work?](episodes/2026-10/i_GxbRQzLKc.md) | 4:50 |
-| 10-01 | [GPT-6.1 Sol 能做出能玩的 3D 游戏？OpenAI DevDay &#124; AI Games & Agents](episodes/2026-10/vRwjof06A-s.md) | 11:32 |
-
-#### 9月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 09-30 | [AI开始接活，真能交付吗？｜OpenAI DevDay: Can AI Actually Deliver?](episodes/2026-09/2-zkfFGwUdk.md) | 7:23 |
-| 09-30 | [Jev 的 4 个 AI 案例：它到底在选什么？ 4 Jev AI Demos: What Is It Actually Choosing?](episodes/2026-09/9PuqpJ3iqh4.md) | 10:03 |
-| 09-29 | [AI 集体放风？GPT-7、Qwen 4、DeepSeek 新消息哪些有实锤？ &#124; AI Model Rumors: What’s Confirmed?](episodes/2026-09/m3HeeSnXRLo.md) | 6:46 |
-| 09-28 | [AI 生成只是开始：它能把作品做出来，还能接着改吗？ &#124; Beyond Generation: Can AI Build and Iterate?](episodes/2026-09/lTWrzIO435c.md) | 6:03 |
-| 09-27 | [一条工单该交给谁？Jev 如何帮 Agent 快速分流](episodes/2026-09/JPV1VsUv1aY.md) | 8:44 |
-| 09-27 | [Copilot 三种新招：Home、Code、Autopilot 变了什么？ &#124; What’s New in Copilot Home, Code & Autopilot?](episodes/2026-09/meJmG8kOkE0.md) | 2:07 |
-| 09-26 | [AI演示太猛，先别急信：Gemini传闻、LongCat与Agent安全 &#124; AI Hype vs Evidence](episodes/2026-09/-LVFJQbnMbE.md) | 7:42 |
-| 09-24 | [GPT-6 API 单价降 50%，AI 账单会跟着减半吗？ &#124; GPT-6 API Prices Cut 50%—Will AI Bills Follow?](episodes/2026-09/dYdp3lqdfNY.md) | 6:47 |
-| 09-23 | [小米MIMO 2.6 Pro：3D游戏真的能跑？ &#124; Xiaomi MIMO 2.6 Pro: Can It Really Run a 3D Game?](episodes/2026-09/xE3BrTxOMuc.md) | 7:58 |
-| 09-22 | [Opus 5.5 要来了？Anthropic、M3.1 与 Step 5 最新线索](episodes/2026-09/a8CieOBddCg.md) | 8:32 |
-| 09-20 | [Fable 5.2 已在云代码中测试 Fable 5.2 Is Now Being Tested in Cloud Code](episodes/2026-09/LwXyYDbGDw0.md) | 6:05 |
-| 09-19 | [AI 不聊天，客服反而更快？看懂 Jev 的三种决定](episodes/2026-09/WeAktXGtQZA.md) | 7:06 |
-| 09-18 | [Gemini Notebook 新增安全云计算机 Gemini Notebook Adds Secure Cloud Computer](episodes/2026-09/8LglYweg26o.md) | 7:23 |
-| 09-17 | [采购代理先问你，再创建采购单：微软AI怎样接手具体工作？](episodes/2026-09/-MzqW0IJOEs.md) | 14:52 |
-| 09-17 | [赫拉利谈AI：你只按确认，决定权还在你手里吗？ &#124; Harari on AI: If You Only Click Approve, Who Is Really Deciding?](episodes/2026-09/Wdze2G6Oebk.md) | 15:26 |
-| 09-16 | [奥特曼预告本周大更新：GPT-6 Sol 会来吗？｜OpenAI Update Signals](episodes/2026-09/brNygGxzJTU.md) | 6:36 |
-| 09-15 | [AI狂飙，谁踩刹车？Grok 5路线与Anthropic警告 &#124; AI Accelerates—Who Hits the Brakes?](episodes/2026-09/PXSVmJcW9cY.md) | 12:07 |
-| 09-15 | [Opus 5.2、GPT-6 Sol、DeepSeek Code 2.0：全是传闻？](episodes/2026-09/j1Z2Z967sX4.md) | 7:31 |
-| 09-14 | [Google DeepMind RSI传闻：证据到哪了？](episodes/2026-09/ITDNPWeHhvs.md) | 6:44 |
-| 09-14 | [我把考试练习装进了工牌｜AI Passport 实操与踩坑 · Open Source Build](episodes/2026-09/EXxxbuiZpOU.md) | 5:07 |
-| 09-12 | [2026最新北京环球影城实游｜霸天虎刺激到腿软！和娜娜的纪念日旅行](episodes/2026-09/bedd5n61rUA.md) | 8:12 |
-| 09-12 | [AI工具学了不少，怎么做出自己的第一个作品？](episodes/2026-09/-0X-BDl4PWw.md) | 4:24 |
-| 09-11 | [DeepSeek V4 1 Flash 单价很低，6项测试却比 Gemini 更费钱？Why Did DS V4.1 Flash Cost More Than Gemini  6 Tests?](episodes/2026-09/E852kfkgt48.md) | 6:52 |
-| 09-10 | [ChatGPT Images 2.5更新：多轮编辑有哪些变化？ ChatGPT Images 2.5: What Changes in Repeated Editing?](episodes/2026-09/96kbkDWWuP0.md) | 7:40 |
-| 09-07 | [GPT-6 Astra：从识别画面，到连续动手](episodes/2026-09/PfB3O2EQEj8.md) | 1:06 |
-| 09-07 | [OpenAI为什么可能推迟上市？奥特曼谈自我改进与安全 Why OpenAI Might Delay Its IPO: Altman on Self-Improvement and Safety](episodes/2026-09/3RPnuK6-RWM.md) | 10:29 |
-| 09-06 | [GPT 6 Astra 公开演示：游戏、3D和电脑操作 GPT-6 Astra demos: games, 3D and computer use—how far do the  go?](episodes/2026-09/yMBkQ-TEXkA.md) | 8:04 |
-| 09-06 | [Gemini 3 8 Flash编程与物理模拟实测 Gemini 3.8 Flash Tested on Coding and Physics Simulation](episodes/2026-09/NetM3feZwMM.md) | 7:04 |
-| 09-05 | [GPT-6 Astra在Terminal-Bench达57.9%  GPT-6 Astra Scores 57.9% on Terminal-Bench](episodes/2026-09/vQuzOnBGhbw.md) | 7:18 |
-
-#### 8月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 08-18 | [DeepSeek V4 Pro发布：实测智能体编程与API阶梯计费机制 DeepSeek-V4-Pro Released: Testing Agent Coding and Tiered API](episodes/2026-08/qqDh7xH6nP4.md) | 8:00 |
-| 08-16 | [Qwen3.8 27B模型离线部署不等于绝对私密：4-bit需13.5G显存与日志检查](episodes/2026-08/WhczDDpxV8k.md) | 6:42 |
-| 08-15 | [Gemini 3 7 Flash发布：三周迭代、价格减半，基准表现如何？Gemini 3.7 Flash: A Three-Week Upgrade, Half-Price Intro](episodes/2026-08/f6WkS2qAdRY.md) | 7:44 |
-| 08-15 | [Meta重磅开源Muse Glimmer 30B本地Agent最强神仙模型来了 Meta Open-Sources Muse Glimmer 30B: The Ultimate Local Agent](episodes/2026-08/PrMqZRts3s8.md) | 8:22 |
-| 08-12 | [比GPT-6更可怕？OpenAI秘密模型Doug曝光，AI圈炸裂！Scarier Than GPT-6? OpenAI's Secret Model 'Doug' Leaked!](episodes/2026-08/_UqkjPAWWpY.md) | 9:44 |
-| 08-10 | [科技圈大动荡！谷歌Gemini紧急叫停，字节秘密训练5万亿模型！AI Industry Shakeup! Gemini Delayed & ByteDance Trains 5T Model!](episodes/2026-08/oRnwqkjQktg.md) | 11:23 |
-| 08-09 | [AI三国杀！马斯克Grok激战OpenAI，Ilya携王牌入局！AI's 3-Way War! Musk's Grok Battles OpenAI as Ilya Enters](episodes/2…124 tokens truncated…des/2025-12/Kdy88kNpJ4Q.md) | 6:52 |
-| 12-02 | [别再啃源码！Code Wiki自动生成完整文档](episodes/2025-12/GXK1no3qb2Y.md) | 6:25 |
-
-#### 11月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 11-30 | [别再瞎搭架构！用Better Agents避开这些坑](episodes/2025-11/dccB68OfhUs.md) | 6:04 |
-| 11-30 | [Toolhouse：几分钟搭出完整AI Agent（无需写后端）](episodes/2025-11/epul_UjGLHY.md) | 7:55 |
-| 11-28 | [谷歌Gemini 3 0 Flash泄露！性能超Pro版](episodes/2025-11/QslxAziEud8.md) | 7:00 |
-| 11-28 | [免费AI助手！Gemini CLI让你的终端聪明10倍](episodes/2025-11/X8sirgASO1U.md) | 6:48 |
-| 11-26 | [别再手动配置MCP！Docker工具箱全教程](episodes/2025-11/3KyYYoQ-thQ.md) | 5:20 |
-| 11-22 | [世界最强网页API？Firecrawl V2 5实测](episodes/2025-11/HRhZAt5oMv4.md) | 6:15 |
-| 11-22 | [揭秘Gemini 3 0 Build Mode：草图变](episodes/2025-11/dCCrUUOHtOc.md) | 5:40 |
-| 11-20 | [告别Cursor！谷歌Antigravity让开发变轻松](episodes/2025-11/8WJnlaAENuA.md) | 5:51 |
-| 11-19 | [Gemini 3.0实测：手把手生成我的世界和Web OS！](episodes/2025-11/LrMEhMPZass.md) | 6:16 |
-| 11-18 | [Grok 4 1登顶AI天梯榜！超越GPT 4的惊人表现](episodes/2025-11/_J-M51OExp8.md) | 7:14 |
-| 11-16 | [开源神器Serena：30+语言智能代码理解](episodes/2025-11/g0_RZMV582k.md) | 6:33 |
-| 11-15 | [谷歌Flows太强了！AI自动处理邮件，解放生产力](episodes/2025-11/nFjFIPxBm4I.md) | 6:30 |
-| 11-14 | [如何抢先体验Gemini 3 0 Pro测试版](episodes/2025-11/q82f5RuCMNo.md) | 6:27 |
-| 11-13 | [76.1% Bug修复率！Verdent如何实现生产级AI编程](episodes/2025-11/yvLWpGgN6mc.md) | 7:29 |
-| 11-10 | [揭秘BMad：AI编程从艺术到工程的革命](episodes/2025-11/8hpZlap0voE.md) | 7:41 |
-| 11-09 | [Google Nano Banana 2泄露！效果离谱震惊AI界](episodes/2025-11/oG1K33rwOCA.md) | 5:44 |
-| 11-07 | [谷歌Gemini 3 0 Pro vs OpenAI Polaris Alpha对决](episodes/2025-11/ecDtGlCsKyo.md) | 6:25 |
-| 11-07 | [Kimi K2 Thinking如何超越OpenAI和谷歌？](episodes/2025-11/v8KnmUgAwI0.md) | 8:31 |
-| 11-05 | [OpenAI神秘新模型泄露！GPT 5 1还是GPT 6？](episodes/2025-11/crF5HtdMlvU.md) | 7:37 |
-| 11-02 | [Willow vs Oak：OpenAI新模型谁更强？实测见分晓](episodes/2025-11/a5Zc8ZDloQI.md) | 6:41 |
-| 11-01 | [从码农到AI项目经理：GitHub 2025战略曝光](episodes/2025-11/HG1dIAXY7Wc.md) | 8:23 |
-
-#### 10月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 10-31 | [Chef本地安装+Notion克隆实战演示](episodes/2025-10/JxavcgP-I38.md) | 7:31 |
-| 10-30 | [Jules AI程序员：免费替代ChatGPT的编程神器](episodes/2025-10/320sv2ky6Ts.md) | 8:31 |
-| 10-30 | [Cursor 2 0震撼更新！AI编程效率提升4倍](episodes/2025-10/G9_VlQncpLg.md) | 8:07 |
-| 10-28 | [Stitch大升级！免费AI设计秒变专业](episodes/2025-10/1lVAmp7sIc4.md) | 6:54 |
-| 10-27 | [没人告诉你的LangChain 1 0秘诀：融资+更新全解析](episodes/2025-10/PXiOWH9ijpE.md) | 8:43 |
-| 10-26 | [别卡在文字！C1 API解决AI UI瓶颈](episodes/2025-10/Ux6Kdj5I8HY.md) | 6:45 |
-| 10-25 | [震惊！Meta为AGI牺牲传奇FAIR团队](episodes/2025-10/Tiv8P36rNwk.md) | 6:37 |
-| 10-25 | [OpenAI新浏览器Atlas：5大功能大盘点！](episodes/2025-10/wnzabaNgRS0.md) | 7:21 |
-| 10-19 | [Gemini CLI 免费又强大：取消 Warp 的5个理由](episodes/2025-10/JQVM-fXTxxQ.md) | 6:50 |
-| 10-19 | [别错过！谷歌AI Studio5大更新速览](episodes/2025-10/9Y2fSZz4058.md) | 7:14 |
-| 10-18 | [别再随便用AI！用SOP写出可靠的](episodes/2025-10/3TWIsXrCwb8.md) | 7:40 |
-| 10-17 | [Open Agent Builder vs AgentKit vs n8n：哪个更强？](episodes/2025-10/n9OcjwW_yLU.md) | 7:02 |
-| 10-16 | [别再只用大模型了！Haiku 4.5才是智能体利器](episodes/2025-10/Iw3wu460XGU.md) | 6:27 |
-| 10-14 | [Gemini 3 0登顶ARC排行榜，AI时代要变了](episodes/2025-10/livFENhcvX8.md) | 6:44 |
-| 10-14 | [Emergent实测：不到1分钟克隆Netflix，效果惊人](episodes/2025-10/76Qn6skZkHw.md) | 7:30 |
-| 10-12 | [OpenSpec：让AI按规范写代码的革命工具](episodes/2025-10/NexwdkKrcUU.md) | 8:32 |
-| 10-11 | [Neo实测：一台能自动从数据到部署的ML工程师](episodes/2025-10/B0Qj2ovnzT8.md) | 8:32 |
-| 10-10 | [Gemini CLI重磅升级：免费用上](episodes/2025-10/AaqTzJwwqpE.md) | 7:28 |
-| 10-08 | [Gemini 2 5 Computer Use 能替你做电脑工作吗？实测回答](episodes/2025-10/O_TyTT2cHeo.md) | 6:28 |
-| 10-08 | [我用Agent Builder做了西部世界旅行顾问，结果惊人](episodes/2025-10/B6NqWfYT2a4.md) | 8:35 |
-| 10-07 | [OpenAI的AgentKit：5个你必须知道的限制](episodes/2025-10/RwgPxMWz0WQ.md) | 7:50 |
-| 10-07 | [OpenAI DevDay 2025：4大发布将颠覆AI应用](episodes/2025-10/CLnv2wUuCbg.md) | 8:55 |
-| 10-06 | [Gemini Code Assist实测：VS Code安装与演示](episodes/2025-10/NmF2EBHpGm0.md) | 6:56 |
-| 10-05 | [Kestra：开源本地编排神器，秒建自动化流程](episodes/2025-10/5wRNqwJxTQw.md) | 8:01 |
-| 10-04 | [DeepSeek V3.2实验版：半价API，媲美顶级模型](episodes/2025-10/7Qo7aA86on0.md) | 8:31 |
-| 10-03 | [Gemini 3.0泄露：Pro与Flash或于10月9日亮相](episodes/2025-10/iMjv_R0eZsU.md) | 6:39 |
-| 10-03 | [别错过！Sora 2内测揭秘：免费+1080P效果](episodes/2025-10/MExdHtR4z-o.md) | 10:15 |
-| 10-02 | [Sonnet 4 5：Anthropic的“虚拟协作者”雏形曝光](episodes/2025-10/Ap4zBl9mBtU.md) | 8:11 |
-| 10-02 | [Claude Code 2 0 VS Code插件大评测](episodes/2025-10/847NTtz5TkY.md) | 7:18 |
-| 10-02 | [Claude Sonnet 4 5：彻底颠覆编程的AI王者？](episodes/2025-10/1OBZHV5Tgcs.md) | 8:32 |
-| 10-02 | [GLM 4 6 实测：能比Claude Sonnet 4 5吗？](episodes/2025-10/DFSbbqx5ny4.md) | 9:19 |
-
-#### 9月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 09-29 | [3分钟看懂 DeepAgent：从建系统到自动化测试](episodes/2025-09/PYvpWhiVPsw.md) | 7:56 |
-| 09-29 | [Traycer实战：5步在VS Code完成MUI集成](episodes/2025-09/ZNBANfNwPp0.md) | 7:48 |
-| 09-27 | [CWM：Meta如何让AI真正懂代码](episodes/2025-09/LM05tO7xdNM.md) | 9:07 |
-| 09-27 | [Copilot CLI免费吗？每月2000次补全实测解析](episodes/2025-09/jAKs4-a-Yls.md) | 7:38 |
-| 09-27 | [没人告诉你的OK Computer写代码真相](episodes/2025-09/G-vtqJRNa8o.md) | 7:22 |
-| 09-27 | [柠檬AI：免费开源的可本地部署通用智能体](episodes/2025-09/ED60Or1kzcg.md) | 8:08 |
-| 09-25 | [阿里Qwen3 全家桶：7大新模型一次看懂](episodes/2025-09/tPIj90Hv-8k.md) | 9:06 |
-| 09-25 | [Qwen3 Coder vs Qwen3 Max：哪个更适合开发者？](episodes/2025-09/NbRm-1yjjq8.md) | 8:26 |
-| 09-24 | [DeepSeek V3 1 Terminus：5大提升和2个短板](episodes/2025-09/lCL81i5kg4o.md) | 8:48 |
-| 09-23 | [别再用烂Agent！试试免费](episodes/2025-09/LSxYNX9R9RI.md) | 8:26 |
-| 09-21 | [Zed AI实测：Windows内测版带来颠覆性体验](episodes/2025-09/UuEge1N018Y.md) | 8:28 |
-| 09-21 | [神经手环揭秘：Meta眼镜如何实现意念控制](episodes/2025-09/BU02fXlNkSE.md) | 4:12 |
-| 09-21 | [Code Supernova免费实测：看图一键生成完整网站](episodes/2025-09/_xj1ZN0C0yg.md) | 7:00 |
-| 09-21 | [Qwen3 Next颠覆AI推理？7大亮点解析](episodes/2025-09/npH_FFujHws.md) | 8:41 |
-| 09-20 | [别再被Claude Code卡住了，用OP Code解决！](episodes/2025-09/HSBOU_4GmLc.md) | 7:45 |
-| 09-19 | [CodeRabbit CLI实测：AI写的代码还能放心吗？](episodes/2025-09/RByntb59B8Y.md) | 7:54 |
-| 09-19 | [智能体支付协议AP2：AI会替你花钱了？](episodes/2025-09/XZ87KDd1w6k.md) | 9:51 |
-| 09-18 | [别再被Claude限速！用GLM 4 5只要3刀](episodes/2025-09/XL51Cq_8dRI.md) | 7:11 |
-| 09-17 | [没人告诉你的Gemini Canvas 隐藏功能！](episodes/2025-09/LevMtbTJRcg.md) | 8:30 |
-| 09-16 | [没人告诉你的TARS：它能直接操作屏幕](episodes/2025-09/L7RREI0yF2k.md) | 7:19 |
-| 09-15 | [Readdy + Cursor：几分钟生成可用全栈网站](episodes/2025-09/WzkBf9GpJCQ.md) | 9:06 |
-| 09-14 | [Convex代理组件揭秘：没人告诉你的实战秘诀](episodes/2025-09/hUNB42FSnhI.md) | 8:38 |
-| 09-13 | [Open Lovable实操：用Firecrawl爬虫秒抓并重建网站](episodes/2025-09/8Mtmmg7RdMs.md) | 8:38 |
-| 09-13 | [7天学会Codebuff，自动化你的开发流程](episodes/2025-09/V3gFalsA-Bc.md) | 6:08 |
-| 09-11 | [这个Nano Banana技巧会彻底改变你的产品设计流程](episodes/2025-09/id9-kXHsNZY.md) | 6:29 |
-| 09-11 | [别再让AI瞎写代码！用Spec Kit一键规范驱动](episodes/2025-09/qbUOMTPZ-iU.md) | 8:21 |
-| 09-10 | [没人告诉你的浏览器指纹真相：这些信息会被识别](episodes/2025-09/ufjBrloQWgU.md) | 6:15 |
-| 09-09 | [别再切应用了！Deep Agent开发办公全包办](episodes/2025-09/uxEicwfzXOY.md) | 7:08 |
-| 09-07 | [Google Stitch每月免费100次！教你迅速薅羊毛](episodes/2025-09/H0KhZIjsjzc.md) | 9:02 |
-| 09-06 | [我实测Kimi K2：500TOKENs与自动工具调用](episodes/2025-09/4dkNNT8Xaq0.md) | 6:36 |
-| 09-06 | [别再把数据传云端！EmbeddingGemma可离线运行](episodes/2025-09/Nij92dSF0F4.md) | 8:27 |
-| 09-05 | [我用Rocket new做了外卖App，5分钟就上线](episodes/2025-09/IBwUhWhakJU.md) | 8:41 |
-| 09-05 | [Junie：让程序员效率起飞的JetBrains全能编码师](episodes/2025-09/iMAekEM1i1o.md) | 7:45 |
-| 09-04 | [Bytebot实战演示：自动下载、阅读并生成报告](episodes/2025-09/tj305q4kiUA.md) | 8:36 |
-| 09-02 | [别再切换工具！DeepCode让开发流程全自动](episodes/2025-09/oPEbK2ieTF8.md) | 8:52 |
-| 09-01 | [纳米香蕉真相：为什么比Midjourney和PS更强](episodes/2025-09/DNvXqZvCCHc.md) | 7:14 |
-
-#### 8月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 08-31 | [Zoer: 5个理由告诉你为什么要试试Zoer ｜](episodes/2025-08/p_hli3vsn5g.md) | 9:43 |
-| 08-30 | [Sim AI：零代码本地部署，秒变你的自动化管家](episodes/2025-08/Uk845AeUBEM.md) | 8:03 |
-| 08-29 | [谷歌隐藏AI神器App Builder！1分钟生成完整网页应用](episodes/2025-08/iaZ2zLzXI1o.md) | 7:05 |
-| 08-28 | [Grok 1 Code Fast 实战评测：44秒生成 SaaS 落地页](episodes/2025-08/-ZPYyKnScaA.md) | 7:45 |
-| 08-27 | [Nano Banana角色一致性封神？Gemini 2 5超强换装实测](episodes/2025-08/RTtRjFxlzcE.md) | 10:31 |
-| 08-26 | [DeepSeek V3.1全评测：1美元500行代码！](episodes/2025-08/t_FK0GKqlTg.md) | 7:14 |
-| 08-25 | [不要再当厨师了！炒菜机3分钟秒杀大厨](episodes/2025-08/2fid7erZsXI.md) | 4:07 |
-| 08-25 | [5大关键技术，造就中国空空导弹强国地位](episodes/2025-08/DDR0gfG97-c.md) | 6:59 |
-| 08-25 | [别再忽视AI安全！Anthropic为何离开](episodes/2025-08/wwpz_nH1LuM.md) | 7:06 |
-| 08-25 | [英伟达主权AI：5大方式加速欧洲医疗升级](episodes/2025-08/EPuCLp00TZo.md) | 7:07 |
-| 08-25 | [5步用 Sentry Seer 自动修复常见前端错误](episodes/2025-08/Ww6jDMEkhT4.md) | 6:23 |
-| 08-24 | [3步学会Agentuity：从安装到云端部署](episodes/2025-08/lPNuY2TP218.md) | 7:11 |
-| 08-24 | [别再用旧模拟器！Genie 3 会颠覆你的世界观](episodes/2025-08/G5EDBWBYl98.md) | 9:14 |
-| 08-23 | [这不是科幻！灵犀X2智能机器人7大功能颠覆家庭生活](episodes/2025-08/kLn-Pq5Qy9k.md) | 3:42 |
-| 08-23 | [CodeLM CLI：终端中的AI超级工程师，完全免费获取方法公开！](episodes/2025-08/aQTjYgHvN0Y.md) | 7:54 |
-| 08-22 | [谷歌Pixel 10发布会：史上首款防水折叠屏震撼登场！](episodes/2025-08/poCyrItea3k.md) | 9:54 |
-| 08-22 | [比Cursor更强？阿里巴巴Quoder代理智能编码平台首测](episodes/2025-08/1x_vgTTNDz4.md) | 8:18 |
-| 08-21 | [震惊！Kombai 这款AI前端工具让设计稿1分钟变完美代码](episodes/2025-08/A9esxc6wrvc.md) | 6:47 |
-| 08-21 | [【72小时限免】震撼发布：Sonic编程AI秒杀GPT！代码生成快10倍！](episodes/2025-08/YH_EM5PizKw.md) | 7:36 |
-| 08-21 | [游戏科学新作首曝！《钟馗》超越悟空的国产神作来了！](episodes/2025-08/rqWvrIJFV6o.md) | 2:02 |
+| 10-28 | [Genie 4世界能改了？下雪、变猫、机器人模拟，下一步接得住吗 …7021 tokens truncated…！](episodes/2025-08/rqWvrIJFV6o.md) | 2:02 |
 | 08-20 | [火焰喷射器实测！现代战场的隐藏大杀器](episodes/2025-08/RW9Qz6zW2Ng.md) | 7:53 |
 | 08-20 | [告别前端限制！Leap让AI代码生成迈向新高度](episodes/2025-08/6Q1gWd6XeuY.md) | 6:53 |
 | 08-19 | [谷歌Gemini CLI重大升级：免费AI编程助手碾压对手](episodes/2025-08/i9yp_3DrZt4.md) | 6:54 |
