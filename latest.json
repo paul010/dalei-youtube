@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-11-29T01:01:05+00:00",
+  "updatedAt": "2026-11-30T00:59:30+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "cjNXBptVW1o",
+      "title": "Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲",
+      "publishedAt": "2026-11-29T10:50:42+00:00",
+      "date": "2026-11-29",
+      "duration": "3:31",
+      "url": "https://www.youtube.com/watch?v=cjNXBptVW1o"
+    },
+    {
+      "id": "OQ1xPKDb_Fo",
+      "title": "Copilot 寫完，我敢直接發嗎？｜大雷 11 月 AI 製作復盤",
+      "publishedAt": "2026-11-29T08:22:27+00:00",
+      "date": "2026-11-29",
+      "duration": "8:40",
+      "url": "https://www.youtube.com/watch?v=OQ1xPKDb_Fo"
+    },
     {
       "id": "V-MnUCNlVlk",
       "title": "MAGI-2 × Kling 4.0｜AI 影像奇觀 01：貼地追車，鏡頭闖進異世界（原聲）",
@@ -20,6 +36,14 @@
       "date": "2026-11-28",
       "duration": "2:29",
       "url": "https://www.youtube.com/watch?v=GuZi1kKkHUQ"
+    },
+    {
+      "id": "O4CcUAahifU",
+      "title": "Claude Sonnet Next？Codex × Antigravity｜同一件事重跑一次",
+      "publishedAt": "2026-11-28T12:34:21+00:00",
+      "date": "2026-11-28",
+      "duration": "8:54",
+      "url": "https://www.youtube.com/watch?v=O4CcUAahifU"
     },
     {
       "id": "OwCxhAQPhYA",
@@ -100,30 +124,6 @@
       "date": "2026-11-25",
       "duration": "9:29",
       "url": "https://www.youtube.com/watch?v=QMRQISQH260"
-    },
-    {
-      "id": "WwpT-APNhLM",
-      "title": "Claude Ship｜測試都通過，AI 的 PR 誰能放行？",
-      "publishedAt": "2026-11-24T23:39:38+00:00",
-      "date": "2026-11-25",
-      "duration": "8:41",
-      "url": "https://www.youtube.com/watch?v=WwpT-APNhLM"
-    },
-    {
-      "id": "p8XVLIeD_kE",
-      "title": "GLM-5.4 × Gemini 4 Neon｜FreeCAD 六軸機械臂，改一個角度怎麼驗？",
-      "publishedAt": "2026-11-23T14:32:53+00:00",
-      "date": "2026-11-23",
-      "duration": "10:24",
-      "url": "https://www.youtube.com/watch?v=p8XVLIeD_kE"
-    },
-    {
-      "id": "bk3cau6cRs0",
-      "title": "Gemini 4 怎麼選？Hydrogen、Neon、Carbon，把返工一起算",
-      "publishedAt": "2026-11-23T14:19:41+00:00",
-      "date": "2026-11-23",
-      "duration": "9:35",
-      "url": "https://www.youtube.com/watch?v=bk3cau6cRs0"
     }
   ]
 }

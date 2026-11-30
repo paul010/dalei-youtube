@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 6131)
+Total output lines: 260
+
 Warning: truncated output (original token count: 13021)
 Total output lines: 495
 
@@ -54,6 +57,9 @@ Total output lines: 620
 #### 11月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 11-29 | [Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲](episodes/2026-11/cjNXBptVW1o.md) | 3:31 |
+| 11-29 | [Copilot 寫完，我敢直接發嗎？｜大雷 11 月 AI 製作復盤](episodes/2026-11/OQ1xPKDb_Fo.md) | 8:40 |
+| 11-28 | [Claude Sonnet Next？Codex × Antigravity｜同一件事重跑一次](episodes/2026-11/O4CcUAahifU.md) | 8:54 |
 | 11-28 | [MAGI-2 × Kling 4.0｜AI 影像奇觀 01：貼地追車，鏡頭闖進異世界（原聲）](episodes/2026-11/V-MnUCNlVlk.md) | 3:01 |
 | 11-28 | [MAGI-2 × Seedance 2.5｜下一個鏡頭接得上嗎？原聲樣片集](episodes/2026-11/GuZi1kKkHUQ.md) | 2:29 |
 | 11-28 | [Inkling 2 Mini × Qwen 3.8 27B｜手機能交檔嗎？](episodes/2026-11/OwCxhAQPhYA.md) | 9:42 |
@@ -111,44 +117,7 @@ Total output lines: 620
 | 11-05 | [混元 Hy4 把戶型圖變 3D，還能接著改嗎？｜GPT、DeepSeek 與小米工廠](episodes/2026-11/5wwYygRhjWU.md) | 8:48 |
 | 11-03 | [AI 會修模型，會自己變強嗎？｜Can AI Improve Itself?](episodes/2026-11/SYTbsvWfkTo.md) | 8:48 |
 | 11-01 | [Grok Bot 接手工作，最後誰驗收？｜AI Teammates: Who Checks the Work?](episodes/2026-11/T3w_UC3gnXI.md) | 9:36 |
-| 11-03 | [Gartner 2027｜第1期：AI會寫程式，為什麼企業還不敢上線？](episodes/2026-11/LLAPQS-xsWU.md) | 13:54 |
-| 11-03 | [做出來了，還能改嗎？AI 遊戲與 Android 開發的下一步 &#124; Built, Now What?](episodes/2026-11/gBhIx2SUXaA.md) | 10:09 |
-| 11-03 | [AI 初稿很快，返工誰來？把驗收、交接與人的時間算清楚](episodes/2026-11/_teASemp6kQ.md) | 7:42 |
-| 11-02 | [AI 做出來了，真的能用嗎？從真機到 Agent 的實作筆記](episodes/2026-11/SN0XcteDG3I.md) | 15:22 |
-| 11-01 | [AI作品很惊艳，然后呢？｜Carbon & Fable: What Comes Next?](episodes/2026-11/Wz5_DeM1Tbg.md) | 9:20 |
-
-#### 10月
-| 日期 | 标题 | 时长 |
-|------|------|------|
-| 10-31 | [8款AI视频同题对比：好看之后，动作能用吗？ &#124; AI Video Comparison](episodes/2026-10/MC1DsyqeEWk.md) | 8:32 |
-| 10-31 | [今年换个方式，用 AI 回看这一年｜FY26：开源实践、志愿服务与生活](episodes/2026-10/SLNr8w1dc2g.md) | 10:47 |
-| 10-31 | [AI帮上忙的那一刻：一句问候，一通电话｜Neuralink & Assistive AI Stories](episodes/2026-10/hj6ViaC3Ogo.md) | 8:32 |
-| 10-31 | [AI长对话越压越短，关键要求还在吗？｜billion-context 资料解读](episodes/2026-10/A6ZX6VbDp5s.md) | 3:06 |
-| 10-31 | [Copilot让PPT能点了，接手后怎么改？｜Interactive Slides & Auto](episodes/2026-10/sog92lIhKkw.md) | 9:54 |
-| 10-30 | [ChatGPT 接上 iCloud：找邮件、排日程，哪些还要自己确认？｜iCloud Mail & Calendar](episodes/2026-10/q7_31eHzrfc.md) | 9:55 |
-| 10-30 | [AI帮你搭好Copilot Studio助手，怎么判断真的做成了？｜MCP Movie Night Concierge](episodes/2026-10/F5P1vUawBPo.md) | 10:24 |
-| 10-30 | [Copilot 会选模型了，任务能交付吗？ &#124; Fusion & Foundry](episodes/2026-10/gagYrl5N6bI.md) | 9:20 |
-| 10-30 | [AI会动了，下一步呢？NVIDIA、ChatGPT与Claude四个案例 &#124; AI’s Next Step](episodes/2026-10/Ph4EeVc07VM.md) | 9:20 |
-| 10-30 | [Claude做科研，进展到底在哪？三项研发案例与OpenAI研究 &#124; AI Research](episodes/2026-10/AERIqiddcSg.md) | 10:25 |
-| 10-29 | [Gemini 4 Carbon总榜第一，代码也赢了吗？&#124; Coding & Cost](episodes/2026-10/pip86wUfP8g.md) | 12:09 |
-| 10-28 | [八款AI视频同题样片：人物、动作与道具，差在哪？ &#124; AI Video Comparison](episodes/2026-10/_8wy92-j878.md) | 10:46 |
-| 10-28 | [Genie 4世界能改了？下雪、变猫、机器人模拟，下一步接得住吗 …7021 tokens truncated…！](episodes/2025-08/rqWvrIJFV6o.md) | 2:02 |
-| 08-20 | [火焰喷射器实测！现代战场的隐藏大杀器](episodes/2025-08/RW9Qz6zW2Ng.md) | 7:53 |
-| 08-20 | [告别前端限制！Leap让AI代码生成迈向新高度](episodes/2025-08/6Q1gWd6XeuY.md) | 6:53 |
-| 08-19 | [谷歌Gemini CLI重大升级：免费AI编程助手碾压对手](episodes/2025-08/i9yp_3DrZt4.md) | 6:54 |
-| 08-19 | [AI驱动的一天：微软365 Copilot实用指南（内部演示曝光）](episodes/2025-08/apf_hx6DM54.md) | 6:04 |
-| 08-19 | [震撼实拍！05式两栖装甲战车海上实弹射击全过程](episodes/2025-08/iJf9Se46bbY.md) | 8:02 |
-| 08-19 | [从零到精通！中国军人首次操作红旗17导弹实弹射击全记录](episodes/2025-08/EI3FYCq1cZc.md) | 8:32 |
-| 08-18 | [Base44测评：让小白秒变产品经理的AI神器](episodes/2025-08/2n1hs2XXD7E.md) | 5:13 |
-| 08-18 | [硅谷AI泡沫：那些无人敢说的AGI真相](episodes/2025-08/6SvD2C15pxM.md) | 7:07 |
-| 08-18 | [亚里士多德级私教不再是贵族特权！AI学习法彻底颠覆教育](episodes/2025-08/pGJjnG0F1pc.md) | 7:40 |
-| 08-17 | [WARP横空出世：52%准确率碾压所有AI编程工具！](episodes/2025-08/XqURsCDkr_s.md) | 6:52 |
-| 08-17 | [Naval Ravikant 成功心法：如何活得不累，还能赚到钱？ / 人间清醒的现代成功法则](episodes/2025-08/sOSNQzZL0dQ.md) | 6:08 |
-| 08-17 | [赢得尊重 vs 追求名气：如何获得真正的影响力？ / 深度对话 / 个人成长 / 大雷早上好](episodes/2025-08/_8LwmuUdPFo.md) | 4:45 |
-| 08-17 | [Naval Ravikant 2025年更新：“如何致富”的终极答案 / 理解VS记忆，解决自由意志悖论](episodes/2025-08/elbwH19q0u4.md) | 6:12 |
-| 08-17 | [Naval Ravikant 终极人生哲学：聪明人如何定义目标、迭代成长、看透名利？](episodes/2025-08/_nCTzcjN6Tk.md) | 5:17 |
-| 08-17 | [“生育率危机是个伪命题” - Naval Ravikant 颠覆性观点深度解析](episodes/2025-08/PQh8mndSDc0.md) | 5:49 |
-| 08-17 | [Naval Ravikant：停止改造他人！掌握3大人生决策心法，选对伴侣、事业和城市](episodes/2025-08/sPLAdu6WZ5k.md) | 6:07 |
+| 11-03 | [Gartner …1131 tokens truncated…| 08-17 | [Naval Ravikant：停止改造他人！掌握3大人生决策心法，选对伴侣、事业和城市](episodes/2025-08/sPLAdu6WZ5k.md) | 6:07 |
 | 08-16 | [Naval Ravikant 深度解读：通往幸福的两条路，哪条更适合你？ / 成功与幸福的终极博弈](episodes/2025-08/NJyB76aaNRI.md) | 6:37 |
 | 08-16 | [Naval Ravikant 震撼预测：即将颠覆世界的三大变革，我们都忽视了！](episodes/2025-08/-x4W9c8m7x4.md) | 6:25 |
 | 08-16 | [CLine 3.25 重大更新：新增“深度智能体”功能，完美解决AI编程超长复杂项目难题！](episodes/2025-08/G6psDfXsGI8.md) | 5:00 |
