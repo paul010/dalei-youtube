@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 5060)
+Total output lines: 227
+
 Warning: truncated output (original token count: 6131)
 Total output lines: 260
 
@@ -57,6 +60,7 @@ Total output lines: 620
 #### 11月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 11-30 | [Seedance 2.0｜陶殼裂開，桌上長出一座城｜每日奇觀 03・原聲](episodes/2026-11/QxapZhSykbo.md) | 3:04 |
 | 11-29 | [Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲](episodes/2026-11/cjNXBptVW1o.md) | 3:31 |
 | 11-29 | [Copilot 寫完，我敢直接發嗎？｜大雷 11 月 AI 製作復盤](episodes/2026-11/OQ1xPKDb_Fo.md) | 8:40 |
 | 11-28 | [Claude Sonnet Next？Codex × Antigravity｜同一件事重跑一次](episodes/2026-11/O4CcUAahifU.md) | 8:54 |
@@ -115,9 +119,7 @@ Total output lines: 620
 | 11-06 | [SharePoint × Work IQ：AI 能建資料庫，怎樣才算做好？ &#124; SharePoint Tools Explained](episodes/2026-11/7Cdo3M77ACw.md) | 9:43 |
 | 11-06 | [ChatGPT Images 2.6：圖片會動，還能接著改嗎？ &#124; GIFs & Edits](episodes/2026-11/-IItcEXGT2Q.md) | 11:48 |
 | 11-05 | [混元 Hy4 把戶型圖變 3D，還能接著改嗎？｜GPT、DeepSeek 與小米工廠](episodes/2026-11/5wwYygRhjWU.md) | 8:48 |
-| 11-03 | [AI 會修模型，會自己變強嗎？｜Can AI Improve Itself?](episodes/2026-11/SYTbsvWfkTo.md) | 8:48 |
-| 11-01 | [Grok Bot 接手工作，最後誰驗收？｜AI Teammates: Who Checks the Work?](episodes/2026-11/T3w_UC3gnXI.md) | 9:36 |
-| 11-03 | [Gartner …1131 tokens truncated…| 08-17 | [Naval Ravikant：停止改造他人！掌握3大人生决策心法，选对伴侣、事业和城市](episodes/2025-08/sPLAdu6WZ5k.md) | 6:07 |
+| 11-03 | [AI 會修模型，會自己變強嗎？｜Can AI…60 tokens truncated…| 08-17 | [Naval Ravikant：停止改造他人！掌握3大人生决策心法，选对伴侣、事业和城市](episodes/2025-08/sPLAdu6WZ5k.md) | 6:07 |
 | 08-16 | [Naval Ravikant 深度解读：通往幸福的两条路，哪条更适合你？ / 成功与幸福的终极博弈](episodes/2025-08/NJyB76aaNRI.md) | 6:37 |
 | 08-16 | [Naval Ravikant 震撼预测：即将颠覆世界的三大变革，我们都忽视了！](episodes/2025-08/-x4W9c8m7x4.md) | 6:25 |
 | 08-16 | [CLine 3.25 重大更新：新增“深度智能体”功能，完美解决AI编程超长复杂项目难题！](episodes/2025-08/G6psDfXsGI8.md) | 5:00 |

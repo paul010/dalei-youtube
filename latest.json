@@ -2,9 +2,17 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-11-30T00:59:30+00:00",
+  "updatedAt": "2026-12-01T01:01:39+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "QxapZhSykbo",
+      "title": "Seedance 2.0｜陶殼裂開，桌上長出一座城｜每日奇觀 03・原聲",
+      "publishedAt": "2026-11-30T10:22:10+00:00",
+      "date": "2026-11-30",
+      "duration": "3:04",
+      "url": "https://www.youtube.com/watch?v=QxapZhSykbo"
+    },
     {
       "id": "cjNXBptVW1o",
       "title": "Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲",
@@ -116,14 +124,6 @@
       "date": "2026-11-25",
       "duration": "9:21",
       "url": "https://www.youtube.com/watch?v=2FQpO2BuGJ8"
-    },
-    {
-      "id": "QMRQISQH260",
-      "title": "Copilot Projects｜聊天開新一輪，Word 和 PPT 還能接著做嗎？",
-      "publishedAt": "2026-11-25T01:10:34+00:00",
-      "date": "2026-11-25",
-      "duration": "9:29",
-      "url": "https://www.youtube.com/watch?v=QMRQISQH260"
     }
   ]
 }
