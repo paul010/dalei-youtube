@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-01T01:01:39+00:00",
+  "updatedAt": "2026-12-02T00:56:33+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "9thv_p91Kig",
+      "title": "Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲",
+      "publishedAt": "2026-12-01T10:23:15+00:00",
+      "date": "2026-12-01",
+      "duration": "3:11",
+      "url": "https://www.youtube.com/watch?v=9thv_p91Kig"
+    },
+    {
+      "id": "O166gsV9wFQ",
+      "title": "Gemini 4 Helium 能用了嗎？｜Google Antigravity 實錄：選模型、驗交付",
+      "publishedAt": "2026-12-01T10:23:03+00:00",
+      "date": "2026-12-01",
+      "duration": "8:41",
+      "url": "https://www.youtube.com/watch?v=O166gsV9wFQ"
+    },
     {
       "id": "QxapZhSykbo",
       "title": "Seedance 2.0｜陶殼裂開，桌上長出一座城｜每日奇觀 03・原聲",
@@ -108,22 +124,6 @@
       "date": "2026-11-25",
       "duration": "9:00",
       "url": "https://www.youtube.com/watch?v=N_JW3Cq2Zqc"
-    },
-    {
-      "id": "xjOFWtxnQTo",
-      "title": "Claude Opus 5.6？動畫能播，還能只改一處嗎？｜The Tea Ride × The Last Page",
-      "publishedAt": "2026-11-25T10:22:03+00:00",
-      "date": "2026-11-25",
-      "duration": "8:57",
-      "url": "https://www.youtube.com/watch?v=xjOFWtxnQTo"
-    },
-    {
-      "id": "2FQpO2BuGJ8",
-      "title": "GLM-5.4 今天能試嗎？｜Claude Opus 5.6、Gemini 4 Helium 傳聞核對",
-      "publishedAt": "2026-11-25T01:10:38+00:00",
-      "date": "2026-11-25",
-      "duration": "9:21",
-      "url": "https://www.youtube.com/watch?v=2FQpO2BuGJ8"
     }
   ]
 }

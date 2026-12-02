@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 5111)
+Total output lines: 234
+
 Warning: truncated output (original token count: 5060)
 Total output lines: 227
 
@@ -57,6 +60,12 @@ Total output lines: 620
 
 ### 2026
 
+#### 12月
+| 日期 | 标题 | 时长 |
+|------|------|------|
+| 12-01 | [Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲](episodes/2026-12/9thv_p91Kig.md) | 3:11 |
+| 12-01 | [Gemini 4 Helium 能用了嗎？｜Google Antigravity 實錄：選模型、驗交付](episodes/2026-12/O166gsV9wFQ.md) | 8:41 |
+
 #### 11月
 | 日期 | 标题 | 时长 |
 |------|------|------|
@@ -100,39 +109,7 @@ Total output lines: 620
 | 11-15 | [Grok Bot 團隊一個月合併約 1.1 萬 PR｜AI 改的程式碼，靠什麼敢合？](episodes/2026-11/9usqefEqQbg.md) | 8:34 |
 | 11-15 | [Gemini 4 Krypton、GPT-6.2 Astra 傳聞｜火箭、月球與港口能證明什麼？](episodes/2026-11/MjTbxs6g49w.md) | 9:04 |
 | 11-14 | [Claude Fable 5.2 做賽車｜跑得快，怎麼驗證更好玩？](episodes/2026-11/GclYNJxRFLw.md) | 8:41 |
-| 11-14 | [Gemini 4 Hydrogen × Claude Fable 5.2｜AI 交付的成果，下次誰接手？](episodes/2026-11/hBpfp70X_hs.md) | 8:35 |
-| 11-14 | [Office 進 Copilot：Word、Excel、PowerPoint 做完，怎麼交給同事？](episodes/2026-11/rL-P9qSL-8U.md) | 8:45 |
-| 11-12 | [Copilot App Blocks：圖表能動，結果就可信嗎？｜3D 地標與收入模型拆解](episodes/2026-11/ivjLlk02coU.md) | 8:56 |
-| 11-11 | [Gemini 4 Carbon 寫出三個作品，交付前怎麼驗？](episodes/2026-11/teAdOCheSqU.md) | 8:36 |
-| 11-11 | [Claude Fable 5.2：遊戲能玩了，下一版怎麼做？](episodes/2026-11/tZ2jiMdHttU.md) | 8:31 |
-| 11-11 | [OpenAI 幫找70年圖紙：找到了，哪張才敢用？](episodes/2026-11/3UkgXcfxWqQ.md) | 6:11 |
-| 11-10 | [GPT-Rosalind：32分鐘找到什麼？線索快了，結論還得驗](episodes/2026-11/YRrdqkNYCAs.md) | 8:57 |
-| 11-10 | [Claude Fable 5.2：電路變實物，千個 Agent 誰來驗收？｜Mythos 5.2 解讀](episodes/2026-11/z3RemFzJARo.md) | 9:27 |
-| 11-10 | [Copilot Harness × Foundry：報告做完了，越權怎麼攔？](episodes/2026-11/ulwMu_dpOCw.md) | 9:23 |
-| 11-09 | [GPT-6.2 Sol？方塊世界能挖能放，動作遊戲接得上嗎？](episodes/2026-11/UWU26IlgdbM.md) | 9:13 |
-| 11-09 | [GPT-6.2 Sol 真的來了？先看黑洞、寶塔與浮城這些作品](episodes/2026-11/PlmhygNm1b4.md) | 9:22 |
-| 11-09 | [Copilot 十大更新：Excel、PowerPoint 做完，還要查什麼？](episodes/2026-11/dh5Zz6FdCjI.md) | 8:38 |
-| 11-08 | [Claude × Qwen 做遊戲：什麼讓人想進去玩？｜地牢、方塊與 AI 小世界](episodes/2026-11/5e1Ys72byGc.md) | 8:57 |
-| 11-08 | [Copilot 多開以後，誰來驗收？｜納德拉談 Agent、Entra 與工作交接](episodes/2026-11/G46m_DzhqUQ.md) | 10:03 |
-| 11-08 | [Qwen4 預覽能造世界？下水卡住之後，下一次改動接得住嗎？](episodes/2026-11/fhgaNDMzUTY.md) | 8:53 |
-| 11-07 | [Claude 6 傳聞、GPT-6 Cyber 官宣｜AI 動手後，誰驗收？](episodes/2026-11/grWgxb7bc1E.md) | 8:50 |
-| 11-06 | [SharePoint × Work IQ：AI 能建資料庫，怎樣才算做好？ &#124; SharePoint Tools Explained](episodes/2026-11/7Cdo3M77ACw.md) | 9:43 |
-| 11-06 | [ChatGPT Images 2.6：圖片會動，還能接著改嗎？ &#124; GIFs & Edits](episodes/2026-11/-IItcEXGT2Q.md) | 11:48 |
-| 11-05 | [混元 Hy4 把戶型圖變 3D，還能接著改嗎？｜GPT、DeepSeek 與小米工廠](episodes/2026-11/5wwYygRhjWU.md) | 8:48 |
-| 11-03 | [AI 會修模型，會自己變強嗎？｜Can AI…60 tokens truncated…| 08-17 | [Naval Ravikant：停止改造他人！掌握3大人生决策心法，选对伴侣、事业和城市](episodes/2025-08/sPLAdu6WZ5k.md) | 6:07 |
-| 08-16 | [Naval Ravikant 深度解读：通往幸福的两条路，哪条更适合你？ / 成功与幸福的终极博弈](episodes/2025-08/NJyB76aaNRI.md) | 6:37 |
-| 08-16 | [Naval Ravikant 震撼预测：即将颠覆世界的三大变革，我们都忽视了！](episodes/2025-08/-x4W9c8m7x4.md) | 6:25 |
-| 08-16 | [CLine 3.25 重大更新：新增“深度智能体”功能，完美解决AI编程超长复杂项目难题！](episodes/2025-08/G6psDfXsGI8.md) | 5:00 |
-| 08-16 | [解放军AR智能眼镜实战画面曝光！开启上帝视角，未来战场已来！](episodes/2025-08/3yUjgdVpi_4.md) | 4:58 |
-| 08-16 | [解放军陆战装备大革新：猛士卡车炮+山猫突击车实弹评测，揭秘未来战争制胜关键！](episodes/2025-08/hJKvsj30RCQ.md) | 4:56 |
-| 08-16 | [解放军单兵装备揭秘：191步枪只是开始！从头到脚的百宝囊如何打造超级战士？](episodes/2025-08/Z8VXE7f1xOc.md) | 6:09 |
-| 08-15 | [SQL入门教程：2025年零基础快速上手数据查询、分析与管理 (含实战案例)](episodes/2025-08/1EdeGnk7AJg.md) | 8:45 |
-| 08-15 | [Archon OS：首个AI编码操作系统！开源安装教程，彻底改变你的AI编程工作流](episodes/2025-08/-y0KHgOqZf8.md) | 4:01 |
-| 08-14 | [OneDrive终极学习教程：从入门到精通，彻底告别文件丢失与空间焦虑！](episodes/2025-08/QEIDhoTzImQ.md) | 5:22 |
-| 08-14 | [NotebookLM终极指南：从入门到精通，打造你的专属AI知识库 (超越ChatGPT)](episodes/2025-08/3MgrIHEZbmo.md) | 8:33 |
-| 08-14 | [AI自动Code Review：CodeRabbit + Claude Code 王炸组合，让Bug和审查时间减半！](episodes/2025-08/bntiiMwksXE.md) | 4:00 |
-| 08-14 | [谷歌I/O 2025炸裂发布：Gemini 2.5、Imagen 4、Veo全面解析，中国开发者成最大赢家？](episodes/2025-08/IYAs_515Wb0.md) | 6:03 |
-| 08-13 | [Qwen Code评测：我因此放弃了Claude Code！每天2000次免费调用，性能堪比Claude 3.5！](episodes/2025-08/8yxWXZAcBQg.md) | 3:53 |
+| 11-14 | [Gemini 4 Hydrogen × Claude Fable 5.2｜AI 交付的成果，下次誰接手？](episodes/2026-11/h…1111 tokens truncated…3 | [Qwen Code评测：我因此放弃了Claude Code！每天2000次免费调用，性能堪比Claude 3.5！](episodes/2025-08/8yxWXZAcBQg.md) | 3:53 |
 | 08-13 | [Power Automate教程：微软官方自动化神器，零代码实现Excel/邮件/桌面任务，10倍提升工作效率！](episodes/2025-08/obSwxhkhOzs.md) | 10:11 |
 | 08-12 | [Devin 2.0深度评测：全球首位AI软件工程师，自动编程、修复Bug、写文档，程序员真要失业了？](episodes/2025-08/s2Eo9LKRntQ.md) | 5:14 |
 | 08-11 | [谷歌AI程序员Jules 2.0史诗级更新！免费、一键PR、自动测试，程序员真要失业了？](episodes/2025-08/KbxO48RU9mI.md) | 3:44 |
