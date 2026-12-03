@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 4122)
+Total output lines: 208
+
 Warning: truncated output (original token count: 5111)
 Total output lines: 234
 
@@ -63,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-02 | [Amazon Ergo｜62 張發票，AI 算完怎麼驗？](episodes/2026-12/G4MxtTOseRE.md) | 8:52 |
+| 12-02 | [Claude Code × LemoLab｜紙上的世界活了：雨傘、紅鶴與霓虹貓｜每日奇觀 05](episodes/2026-12/LGsmgEs8y_Q.md) | 3:06 |
+| 12-02 | [AI 交付了，你怎麼驗？｜Codex Cloud、SVG／Blender、CellGemma](episodes/2026-12/pmnQkoIkfBQ.md) | 8:02 |
 | 12-01 | [Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲](episodes/2026-12/9thv_p91Kig.md) | 3:11 |
 | 12-01 | [Gemini 4 Helium 能用了嗎？｜Google Antigravity 實錄：選模型、驗交付](episodes/2026-12/O166gsV9wFQ.md) | 8:41 |
 
@@ -106,10 +112,7 @@ Total output lines: 620
 | 11-16 | [Qwen4-Max 做出會飛的 Unity 賽車｜第一版做完，誰能接手？](episodes/2026-11/98Px6MsK2Y4.md) | 9:20 |
 | 11-16 | [Jev 實戰集錦｜Agent 顯示完成，為什麼還在選付款？](episodes/2026-11/pe6rjkLzzs8.md) | 9:08 |
 | 11-16 | [Gemini 4 Hydrogen 做出 3D 火箭｜這些 AI 演示，怎樣才算能交付？](episodes/2026-11/odn-Xqxt1Kc.md) | 9:01 |
-| 11-15 | [Grok Bot 團隊一個月合併約 1.1 萬 PR｜AI 改的程式碼，靠什麼敢合？](episodes/2026-11/9usqefEqQbg.md) | 8:34 |
-| 11-15 | [Gemini 4 Krypton、GPT-6.2 Astra 傳聞｜火箭、月球與港口能證明什麼？](episodes/2026-11/MjTbxs6g49w.md) | 9:04 |
-| 11-14 | [Claude Fable 5.2 做賽車｜跑得快，怎麼驗證更好玩？](episodes/2026-11/GclYNJxRFLw.md) | 8:41 |
-| 11-14 | [Gemini 4 Hydrogen × Claude Fable 5.2｜AI 交付的成果，下次誰接手？](episodes/2026-11/h…1111 tokens truncated…3 | [Qwen Code评测：我因此放弃了Claude Code！每天2000次免费调用，性能堪比Claude 3.5！](episodes/2025-08/8yxWXZAcBQg.md) | 3:53 |
+| 11-15 | [Grok Bot 團隊一個月合併約 1.1 …122 tokens truncated…3 | [Qwen Code评测：我因此放弃了Claude Code！每天2000次免费调用，性能堪比Claude 3.5！](episodes/2025-08/8yxWXZAcBQg.md) | 3:53 |
 | 08-13 | [Power Automate教程：微软官方自动化神器，零代码实现Excel/邮件/桌面任务，10倍提升工作效率！](episodes/2025-08/obSwxhkhOzs.md) | 10:11 |
 | 08-12 | [Devin 2.0深度评测：全球首位AI软件工程师，自动编程、修复Bug、写文档，程序员真要失业了？](episodes/2025-08/s2Eo9LKRntQ.md) | 5:14 |
 | 08-11 | [谷歌AI程序员Jules 2.0史诗级更新！免费、一键PR、自动测试，程序员真要失业了？](episodes/2025-08/KbxO48RU9mI.md) | 3:44 |

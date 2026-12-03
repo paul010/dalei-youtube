@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-02T00:56:33+00:00",
+  "updatedAt": "2026-12-03T01:01:30+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "G4MxtTOseRE",
+      "title": "Amazon Ergo｜62 張發票，AI 算完怎麼驗？",
+      "publishedAt": "2026-12-02T12:32:40+00:00",
+      "date": "2026-12-02",
+      "duration": "8:52",
+      "url": "https://www.youtube.com/watch?v=G4MxtTOseRE"
+    },
+    {
+      "id": "LGsmgEs8y_Q",
+      "title": "Claude Code × LemoLab｜紙上的世界活了：雨傘、紅鶴與霓虹貓｜每日奇觀 05",
+      "publishedAt": "2026-12-02T11:29:55+00:00",
+      "date": "2026-12-02",
+      "duration": "3:06",
+      "url": "https://www.youtube.com/watch?v=LGsmgEs8y_Q"
+    },
+    {
+      "id": "pmnQkoIkfBQ",
+      "title": "AI 交付了，你怎麼驗？｜Codex Cloud、SVG／Blender、CellGemma",
+      "publishedAt": "2026-12-02T03:05:59+00:00",
+      "date": "2026-12-02",
+      "duration": "8:02",
+      "url": "https://www.youtube.com/watch?v=pmnQkoIkfBQ"
+    },
     {
       "id": "9thv_p91Kig",
       "title": "Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲",
@@ -100,30 +124,6 @@
       "date": "2026-11-27",
       "duration": "8:46",
       "url": "https://www.youtube.com/watch?v=EEQt2z3kTCA"
-    },
-    {
-      "id": "LF18wIJzgdc",
-      "title": "OpenBot 週報敢自動寄？工單先交草稿，寄出前誰點頭",
-      "publishedAt": "2026-11-26T07:13:42+00:00",
-      "date": "2026-11-26",
-      "duration": "9:23",
-      "url": "https://www.youtube.com/watch?v=LF18wIJzgdc"
-    },
-    {
-      "id": "M9KtHQCH1nM",
-      "title": "Microsoft Teams 智慧來電代接 × 逐段口譯｜電話接了，下一步誰負責？",
-      "publishedAt": "2026-11-26T02:47:48+00:00",
-      "date": "2026-11-26",
-      "duration": "8:44",
-      "url": "https://www.youtube.com/watch?v=M9KtHQCH1nM"
-    },
-    {
-      "id": "N_JW3Cq2Zqc",
-      "title": "Microsoft Teams 逐段口譯｜全場都能聽，跨語會議怎麼接話？",
-      "publishedAt": "2026-11-25T14:02:43+00:00",
-      "date": "2026-11-25",
-      "duration": "9:00",
-      "url": "https://www.youtube.com/watch?v=N_JW3Cq2Zqc"
     }
   ]
 }
