@@ -66,6 +66,7 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-04 | [CellGemma 研究到哪一步？Cursor 改名、Amazon Ergo 成本怎麼算](episodes/2026-12/Vb_bCKBu7UY.md) | 9:03 |
 | 12-03 | [一支筆畫出珠峰：從紙上小城到積木登月｜每日奇觀 06](episodes/2026-12/70im96LaOZA.md) | 3:02 |
 | 12-03 | [Qualia × Microsoft GPU｜AI 做完，誰來接？從機房到漏一筆的報表](episodes/2026-12/D_sWeAqsIg8.md) | 8:31 |
 | 12-02 | [Amazon Ergo｜62 張發票，AI 算完怎麼驗？](episodes/2026-12/G4MxtTOseRE.md) | 8:52 |
