@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-03 | [一支筆畫出珠峰：從紙上小城到積木登月｜每日奇觀 06](episodes/2026-12/70im96LaOZA.md) | 3:02 |
+| 12-03 | [Qualia × Microsoft GPU｜AI 做完，誰來接？從機房到漏一筆的報表](episodes/2026-12/D_sWeAqsIg8.md) | 8:31 |
 | 12-02 | [Amazon Ergo｜62 張發票，AI 算完怎麼驗？](episodes/2026-12/G4MxtTOseRE.md) | 8:52 |
 | 12-02 | [Claude Code × LemoLab｜紙上的世界活了：雨傘、紅鶴與霓虹貓｜每日奇觀 05](episodes/2026-12/LGsmgEs8y_Q.md) | 3:06 |
 | 12-02 | [AI 交付了，你怎麼驗？｜Codex Cloud、SVG／Blender、CellGemma](episodes/2026-12/pmnQkoIkfBQ.md) | 8:02 |
