@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-04T02:04:35+00:00",
+  "updatedAt": "2026-12-05T01:07:14+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "jbuxc65_CqE",
+      "title": "Seedance 2.0 能把鯨魚換氣做多真？｜AI 野生世界・每日奇觀 07",
+      "publishedAt": "2026-12-04T14:09:17+00:00",
+      "date": "2026-12-04",
+      "duration": "3:01",
+      "url": "https://www.youtube.com/watch?v=jbuxc65_CqE"
+    },
+    {
+      "id": "ZNuU559vZKA",
+      "title": "Codex × Figma｜怎麼把點子做成能試的？咖啡包裝實錄",
+      "publishedAt": "2026-12-04T07:06:55+00:00",
+      "date": "2026-12-04",
+      "duration": "8:23",
+      "url": "https://www.youtube.com/watch?v=ZNuU559vZKA"
+    },
     {
       "id": "Vb_bCKBu7UY",
       "title": "CellGemma 研究到哪一步？Cursor 改名、Amazon Ergo 成本怎麼算",
@@ -108,22 +124,6 @@
       "date": "2026-11-28",
       "duration": "2:29",
       "url": "https://www.youtube.com/watch?v=GuZi1kKkHUQ"
-    },
-    {
-      "id": "O4CcUAahifU",
-      "title": "Claude Sonnet Next？Codex × Antigravity｜同一件事重跑一次",
-      "publishedAt": "2026-11-28T12:34:21+00:00",
-      "date": "2026-11-28",
-      "duration": "8:54",
-      "url": "https://www.youtube.com/watch?v=O4CcUAahifU"
-    },
-    {
-      "id": "OwCxhAQPhYA",
-      "title": "Inkling 2 Mini × Qwen 3.8 27B｜手機能交檔嗎？",
-      "publishedAt": "2026-11-28T06:10:31+00:00",
-      "date": "2026-11-28",
-      "duration": "9:42",
-      "url": "https://www.youtube.com/watch?v=OwCxhAQPhYA"
     }
   ]
 }
