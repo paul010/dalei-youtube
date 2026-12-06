@@ -2,9 +2,17 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-05T01:07:14+00:00",
+  "updatedAt": "2026-12-06T00:56:58+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "sjRL_0VUGXU",
+      "title": "一格漫畫，怎麼走進一座城？｜快門、輪軌與翻頁・每日奇觀 08",
+      "publishedAt": "2026-12-05T09:00:29+00:00",
+      "date": "2026-12-05",
+      "duration": "3:01",
+      "url": "https://www.youtube.com/watch?v=sjRL_0VUGXU"
+    },
     {
       "id": "jbuxc65_CqE",
       "title": "Seedance 2.0 能把鯨魚換氣做多真？｜AI 野生世界・每日奇觀 07",
@@ -116,14 +124,6 @@
       "date": "2026-11-28",
       "duration": "3:01",
       "url": "https://www.youtube.com/watch?v=V-MnUCNlVlk"
-    },
-    {
-      "id": "GuZi1kKkHUQ",
-      "title": "MAGI-2 × Seedance 2.5｜下一個鏡頭接得上嗎？原聲樣片集",
-      "publishedAt": "2026-11-28T13:01:33+00:00",
-      "date": "2026-11-28",
-      "duration": "2:29",
-      "url": "https://www.youtube.com/watch?v=GuZi1kKkHUQ"
     }
   ]
 }
