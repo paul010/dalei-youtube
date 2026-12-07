@@ -2,9 +2,41 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-06T00:56:58+00:00",
+  "updatedAt": "2026-12-07T01:02:03+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "EdYtlF6meF4",
+      "title": "從雲海飛到深空｜火箭升空、土星環與黑洞・每日奇觀 09",
+      "publishedAt": "2026-12-07T00:47:28+00:00",
+      "date": "2026-12-07",
+      "duration": "3:18",
+      "url": "https://www.youtube.com/watch?v=EdYtlF6meF4"
+    },
+    {
+      "id": "XWPjz7KzLQU",
+      "title": "Pillowfort × Claude Code｜只改一處，改完能交接嗎？",
+      "publishedAt": "2026-12-07T00:13:35+00:00",
+      "date": "2026-12-07",
+      "duration": "8:33",
+      "url": "https://www.youtube.com/watch?v=XWPjz7KzLQU"
+    },
+    {
+      "id": "GejV-k4eVpE",
+      "title": "MiniMax M4 真省錢嗎？｜能跑、能改、能交接才算完",
+      "publishedAt": "2026-12-06T11:20:56+00:00",
+      "date": "2026-12-06",
+      "duration": "8:31",
+      "url": "https://www.youtube.com/watch?v=GejV-k4eVpE"
+    },
+    {
+      "id": "bginXI-nSIw",
+      "title": "Gemini 4 Neon 找得回那兩秒嗎？｜ReelRoom 剪輯、四個新代號與 100T",
+      "publishedAt": "2026-12-06T11:20:54+00:00",
+      "date": "2026-12-06",
+      "duration": "8:31",
+      "url": "https://www.youtube.com/watch?v=bginXI-nSIw"
+    },
     {
       "id": "sjRL_0VUGXU",
       "title": "一格漫畫，怎麼走進一座城？｜快門、輪軌與翻頁・每日奇觀 08",
@@ -92,38 +124,6 @@
       "date": "2026-12-01",
       "duration": "8:41",
       "url": "https://www.youtube.com/watch?v=O166gsV9wFQ"
-    },
-    {
-      "id": "QxapZhSykbo",
-      "title": "Seedance 2.0｜陶殼裂開，桌上長出一座城｜每日奇觀 03・原聲",
-      "publishedAt": "2026-11-30T10:22:10+00:00",
-      "date": "2026-11-30",
-      "duration": "3:04",
-      "url": "https://www.youtube.com/watch?v=QxapZhSykbo"
-    },
-    {
-      "id": "cjNXBptVW1o",
-      "title": "Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲",
-      "publishedAt": "2026-11-29T10:50:42+00:00",
-      "date": "2026-11-29",
-      "duration": "3:31",
-      "url": "https://www.youtube.com/watch?v=cjNXBptVW1o"
-    },
-    {
-      "id": "OQ1xPKDb_Fo",
-      "title": "Copilot 寫完，我敢直接發嗎？｜大雷 11 月 AI 製作復盤",
-      "publishedAt": "2026-11-29T08:22:27+00:00",
-      "date": "2026-11-29",
-      "duration": "8:40",
-      "url": "https://www.youtube.com/watch?v=OQ1xPKDb_Fo"
-    },
-    {
-      "id": "V-MnUCNlVlk",
-      "title": "MAGI-2 × Kling 4.0｜AI 影像奇觀 01：貼地追車，鏡頭闖進異世界（原聲）",
-      "publishedAt": "2026-11-28T13:31:26+00:00",
-      "date": "2026-11-28",
-      "duration": "3:01",
-      "url": "https://www.youtube.com/watch?v=V-MnUCNlVlk"
     }
   ]
 }

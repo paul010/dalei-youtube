@@ -66,6 +66,10 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-07 | [從雲海飛到深空｜火箭升空、土星環與黑洞・每日奇觀 09](episodes/2026-12/EdYtlF6meF4.md) | 3:18 |
+| 12-07 | [Pillowfort × Claude Code｜只改一處，改完能交接嗎？](episodes/2026-12/XWPjz7KzLQU.md) | 8:33 |
+| 12-06 | [MiniMax M4 真省錢嗎？｜能跑、能改、能交接才算完](episodes/2026-12/GejV-k4eVpE.md) | 8:31 |
+| 12-06 | [Gemini 4 Neon 找得回那兩秒嗎？｜ReelRoom 剪輯、四個新代號與 100T](episodes/2026-12/bginXI-nSIw.md) | 8:31 |
 | 12-05 | [一格漫畫，怎麼走進一座城？｜快門、輪軌與翻頁・每日奇觀 08](episodes/2026-12/sjRL_0VUGXU.md) | 3:01 |
 | 12-04 | [Seedance 2.0 能把鯨魚換氣做多真？｜AI 野生世界・每日奇觀 07](episodes/2026-12/jbuxc65_CqE.md) | 3:01 |
 | 12-04 | [Codex × Figma｜怎麼把點子做成能試的？咖啡包裝實錄](episodes/2026-12/ZNuU559vZKA.md) | 8:23 |
