@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-08 | [兩段 AI 打戲，第二招接得上嗎？｜Astra Next × Opus Next 社群樣片](episodes/2026-12/sVbps-emt98.md) | 8:40 |
+| 12-07 | [Claude Code × GPT Image｜从地板风车到舞台节拍｜每日奇观 10](episodes/2026-12/hXjy1qBDaCU.md) | 3:05 |
 | 12-07 | [從雲海飛到深空｜火箭升空、土星環與黑洞・每日奇觀 09](episodes/2026-12/EdYtlF6meF4.md) | 3:18 |
 | 12-07 | [Pillowfort × Claude Code｜只改一處，改完能交接嗎？](episodes/2026-12/XWPjz7KzLQU.md) | 8:33 |
 | 12-06 | [MiniMax M4 真省錢嗎？｜能跑、能改、能交接才算完](episodes/2026-12/GejV-k4eVpE.md) | 8:31 |

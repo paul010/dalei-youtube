@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-07T01:02:03+00:00",
+  "updatedAt": "2026-12-08T01:01:17+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "sVbps-emt98",
+      "title": "兩段 AI 打戲，第二招接得上嗎？｜Astra Next × Opus Next 社群樣片",
+      "publishedAt": "2026-12-07T23:38:51+00:00",
+      "date": "2026-12-08",
+      "duration": "8:40",
+      "url": "https://www.youtube.com/watch?v=sVbps-emt98"
+    },
+    {
+      "id": "hXjy1qBDaCU",
+      "title": "Claude Code × GPT Image｜从地板风车到舞台节拍｜每日奇观 10",
+      "publishedAt": "2026-12-07T11:49:35+00:00",
+      "date": "2026-12-07",
+      "duration": "3:05",
+      "url": "https://www.youtube.com/watch?v=hXjy1qBDaCU"
+    },
     {
       "id": "EdYtlF6meF4",
       "title": "從雲海飛到深空｜火箭升空、土星環與黑洞・每日奇觀 09",
@@ -108,22 +124,6 @@
       "date": "2026-12-02",
       "duration": "8:02",
       "url": "https://www.youtube.com/watch?v=pmnQkoIkfBQ"
-    },
-    {
-      "id": "9thv_p91Kig",
-      "title": "Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲",
-      "publishedAt": "2026-12-01T10:23:15+00:00",
-      "date": "2026-12-01",
-      "duration": "3:11",
-      "url": "https://www.youtube.com/watch?v=9thv_p91Kig"
-    },
-    {
-      "id": "O166gsV9wFQ",
-      "title": "Gemini 4 Helium 能用了嗎？｜Google Antigravity 實錄：選模型、驗交付",
-      "publishedAt": "2026-12-01T10:23:03+00:00",
-      "date": "2026-12-01",
-      "duration": "8:41",
-      "url": "https://www.youtube.com/watch?v=O166gsV9wFQ"
     }
   ]
 }
