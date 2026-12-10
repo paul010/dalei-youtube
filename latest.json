@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-09T00:56:34+00:00",
+  "updatedAt": "2026-12-10T01:01:13+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "97RlR-Ycvck",
+      "title": "海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12",
+      "publishedAt": "2026-12-09T11:32:15+00:00",
+      "date": "2026-12-09",
+      "duration": "3:10",
+      "url": "https://www.youtube.com/watch?v=97RlR-Ycvck"
+    },
+    {
+      "id": "J1MhRCgKbL0",
+      "title": "Microsoft Agent 365｜本地 Agent 能查账，为什么存不下？",
+      "publishedAt": "2026-12-09T11:20:43+00:00",
+      "date": "2026-12-09",
+      "duration": "8:40",
+      "url": "https://www.youtube.com/watch?v=J1MhRCgKbL0"
+    },
+    {
+      "id": "50Fl26baXNI",
+      "title": "HappyWan 做的商品广告能交吗？先看摩卡壶倒出的第一滴",
+      "publishedAt": "2026-12-09T04:46:22+00:00",
+      "date": "2026-12-09",
+      "duration": "7:52",
+      "url": "https://www.youtube.com/watch?v=50Fl26baXNI"
+    },
     {
       "id": "rkJ6FW421Dw",
       "title": "从猎鹰俯冲到红纸船穿过雨城｜每日奇观 11",
@@ -100,30 +124,6 @@
       "date": "2026-12-04",
       "duration": "9:03",
       "url": "https://www.youtube.com/watch?v=Vb_bCKBu7UY"
-    },
-    {
-      "id": "70im96LaOZA",
-      "title": "一支筆畫出珠峰：從紙上小城到積木登月｜每日奇觀 06",
-      "publishedAt": "2026-12-03T11:28:43+00:00",
-      "date": "2026-12-03",
-      "duration": "3:02",
-      "url": "https://www.youtube.com/watch?v=70im96LaOZA"
-    },
-    {
-      "id": "D_sWeAqsIg8",
-      "title": "Qualia × Microsoft GPU｜AI 做完，誰來接？從機房到漏一筆的報表",
-      "publishedAt": "2026-12-03T03:00:22+00:00",
-      "date": "2026-12-03",
-      "duration": "8:31",
-      "url": "https://www.youtube.com/watch?v=D_sWeAqsIg8"
-    },
-    {
-      "id": "G4MxtTOseRE",
-      "title": "Amazon Ergo｜62 張發票，AI 算完怎麼驗？",
-      "publishedAt": "2026-12-02T12:32:40+00:00",
-      "date": "2026-12-02",
-      "duration": "8:52",
-      "url": "https://www.youtube.com/watch?v=G4MxtTOseRE"
     }
   ]
 }

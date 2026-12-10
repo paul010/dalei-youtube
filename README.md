@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-09 | [海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12](episodes/2026-12/97RlR-Ycvck.md) | 3:10 |
+| 12-09 | [Microsoft Agent 365｜本地 Agent 能查账，为什么存不下？](episodes/2026-12/J1MhRCgKbL0.md) | 8:40 |
+| 12-09 | [HappyWan 做的商品广告能交吗？先看摩卡壶倒出的第一滴](episodes/2026-12/50Fl26baXNI.md) | 7:52 |
 | 12-09 | [从猎鹰俯冲到红纸船穿过雨城｜每日奇观 11](episodes/2026-12/rkJ6FW421Dw.md) | 3:03 |
 | 12-08 | [MiniMax M4｜改个按钮敢交给它吗？先看它怎么交付](episodes/2026-12/Kkqd8xc-PsA.md) | 8:02 |
 | 12-08 | [兩段 AI 打戲，第二招接得上嗎？｜Astra Next × Opus Next 社群樣片](episodes/2026-12/sVbps-emt98.md) | 8:40 |
