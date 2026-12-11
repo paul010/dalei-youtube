@@ -2,9 +2,17 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-10T01:01:13+00:00",
+  "updatedAt": "2026-12-11T01:00:54+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "ygxbNx5_lWA",
+      "title": "从巨型厨房到月球｜AI Adventures from a Giant Kitchen to the Moon｜每日奇观 13",
+      "publishedAt": "2026-12-10T12:34:34+00:00",
+      "date": "2026-12-10",
+      "duration": "3:27",
+      "url": "https://www.youtube.com/watch?v=ygxbNx5_lWA"
+    },
     {
       "id": "97RlR-Ycvck",
       "title": "海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12",
@@ -116,14 +124,6 @@
       "date": "2026-12-04",
       "duration": "8:23",
       "url": "https://www.youtube.com/watch?v=ZNuU559vZKA"
-    },
-    {
-      "id": "Vb_bCKBu7UY",
-      "title": "CellGemma 研究到哪一步？Cursor 改名、Amazon Ergo 成本怎麼算",
-      "publishedAt": "2026-12-04T01:22:58+00:00",
-      "date": "2026-12-04",
-      "duration": "9:03",
-      "url": "https://www.youtube.com/watch?v=Vb_bCKBu7UY"
     }
   ]
 }

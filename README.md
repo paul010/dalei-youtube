@@ -66,6 +66,7 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-10 | [从巨型厨房到月球｜AI Adventures from a Giant Kitchen to the Moon｜每日奇观 13](episodes/2026-12/ygxbNx5_lWA.md) | 3:27 |
 | 12-09 | [海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12](episodes/2026-12/97RlR-Ycvck.md) | 3:10 |
 | 12-09 | [Microsoft Agent 365｜本地 Agent 能查账，为什么存不下？](episodes/2026-12/J1MhRCgKbL0.md) | 8:40 |
 | 12-09 | [HappyWan 做的商品广告能交吗？先看摩卡壶倒出的第一滴](episodes/2026-12/50Fl26baXNI.md) | 7:52 |
