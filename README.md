@@ -66,6 +66,7 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-11 | [AI 城市入夜后：霓虹追车、午夜舞台与纸城｜After Dark: AI Animated Worlds｜每日奇观 14](episodes/2026-12/1dGivEA_x5Q.md) | 3:06 |
 | 12-10 | [从巨型厨房到月球｜AI Adventures from a Giant Kitchen to the Moon｜每日奇观 13](episodes/2026-12/ygxbNx5_lWA.md) | 3:27 |
 | 12-09 | [海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12](episodes/2026-12/97RlR-Ycvck.md) | 3:10 |
 | 12-09 | [Microsoft Agent 365｜本地 Agent 能查账，为什么存不下？](episodes/2026-12/J1MhRCgKbL0.md) | 8:40 |
