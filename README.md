@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-12 | [GPT-6.3 Astra 值得换吗？拿上次返工的活试试｜Should You Switch from Claude to GPT-6.3?](episodes/2026-12/1ijCXICEpeM.md) | 9:32 |
+| 12-12 | [Claude Model 7 × Gemini，AI 做完了，你能接着改吗？｜Can You Edit What AI Delivers?](episodes/2026-12/CxYBO9GQ4cs.md) | 8:32 |
+| 12-12 | [GPT-6.3 Astra 怎么从 40 分钟录屏里找出那两秒？｜How Astra Finds the Moment That Matters](episodes/2026-12/AX946rssHnw.md) | 8:03 |
 | 12-11 | [AI 城市入夜后：霓虹追车、午夜舞台与纸城｜After Dark: AI Animated Worlds｜每日奇观 14](episodes/2026-12/1dGivEA_x5Q.md) | 3:06 |
 | 12-10 | [从巨型厨房到月球｜AI Adventures from a Giant Kitchen to the Moon｜每日奇观 13](episodes/2026-12/ygxbNx5_lWA.md) | 3:27 |
 | 12-09 | [海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12](episodes/2026-12/97RlR-Ycvck.md) | 3:10 |

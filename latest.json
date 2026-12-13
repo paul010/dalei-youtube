@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-12T01:02:01+00:00",
+  "updatedAt": "2026-12-13T01:05:57+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "1ijCXICEpeM",
+      "title": "GPT-6.3 Astra 值得换吗？拿上次返工的活试试｜Should You Switch from Claude to GPT-6.3?",
+      "publishedAt": "2026-12-12T10:27:52+00:00",
+      "date": "2026-12-12",
+      "duration": "9:32",
+      "url": "https://www.youtube.com/watch?v=1ijCXICEpeM"
+    },
+    {
+      "id": "CxYBO9GQ4cs",
+      "title": "Claude Model 7 × Gemini，AI 做完了，你能接着改吗？｜Can You Edit What AI Delivers?",
+      "publishedAt": "2026-12-12T07:02:56+00:00",
+      "date": "2026-12-12",
+      "duration": "8:32",
+      "url": "https://www.youtube.com/watch?v=CxYBO9GQ4cs"
+    },
+    {
+      "id": "AX946rssHnw",
+      "title": "GPT-6.3 Astra 怎么从 40 分钟录屏里找出那两秒？｜How Astra Finds the Moment That Matters",
+      "publishedAt": "2026-12-12T07:02:43+00:00",
+      "date": "2026-12-12",
+      "duration": "8:03",
+      "url": "https://www.youtube.com/watch?v=AX946rssHnw"
+    },
     {
       "id": "1dGivEA_x5Q",
       "title": "AI 城市入夜后：霓虹追车、午夜舞台与纸城｜After Dark: AI Animated Worlds｜每日奇观 14",
@@ -100,30 +124,6 @@
       "date": "2026-12-06",
       "duration": "8:31",
       "url": "https://www.youtube.com/watch?v=GejV-k4eVpE"
-    },
-    {
-      "id": "bginXI-nSIw",
-      "title": "Gemini 4 Neon 找得回那兩秒嗎？｜ReelRoom 剪輯、四個新代號與 100T",
-      "publishedAt": "2026-12-06T11:20:54+00:00",
-      "date": "2026-12-06",
-      "duration": "8:31",
-      "url": "https://www.youtube.com/watch?v=bginXI-nSIw"
-    },
-    {
-      "id": "sjRL_0VUGXU",
-      "title": "一格漫畫，怎麼走進一座城？｜快門、輪軌與翻頁・每日奇觀 08",
-      "publishedAt": "2026-12-05T09:00:29+00:00",
-      "date": "2026-12-05",
-      "duration": "3:01",
-      "url": "https://www.youtube.com/watch?v=sjRL_0VUGXU"
-    },
-    {
-      "id": "jbuxc65_CqE",
-      "title": "Seedance 2.0 能把鯨魚換氣做多真？｜AI 野生世界・每日奇觀 07",
-      "publishedAt": "2026-12-04T14:09:17+00:00",
-      "date": "2026-12-04",
-      "duration": "3:01",
-      "url": "https://www.youtube.com/watch?v=jbuxc65_CqE"
     }
   ]
 }
