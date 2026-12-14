@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-14 | [GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?](episodes/2026-12/jXErQcPeciY.md) | 8:45 |
+| 12-13 | [GPT-6.3 Astra × Claude Fable 5.2｜AI 做完了，你怎么验？How to Check AI’s Work](episodes/2026-12/i8bKpmkoeSA.md) | 8:36 |
+| 12-13 | [GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2](episodes/2026-12/GbRArOv8RNE.md) | 8:33 |
 | 12-12 | [GPT-6.3 Astra 值得换吗？拿上次返工的活试试｜Should You Switch from Claude to GPT-6.3?](episodes/2026-12/1ijCXICEpeM.md) | 9:32 |
 | 12-12 | [Claude Model 7 × Gemini，AI 做完了，你能接着改吗？｜Can You Edit What AI Delivers?](episodes/2026-12/CxYBO9GQ4cs.md) | 8:32 |
 | 12-12 | [GPT-6.3 Astra 怎么从 40 分钟录屏里找出那两秒？｜How Astra Finds the Moment That Matters](episodes/2026-12/AX946rssHnw.md) | 8:03 |

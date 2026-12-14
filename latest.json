@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-13T01:05:57+00:00",
+  "updatedAt": "2026-12-14T01:01:53+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "jXErQcPeciY",
+      "title": "GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?",
+      "publishedAt": "2026-12-13T23:53:09+00:00",
+      "date": "2026-12-14",
+      "duration": "8:45",
+      "url": "https://www.youtube.com/watch?v=jXErQcPeciY"
+    },
+    {
+      "id": "i8bKpmkoeSA",
+      "title": "GPT-6.3 Astra × Claude Fable 5.2｜AI 做完了，你怎么验？How to Check AI’s Work",
+      "publishedAt": "2026-12-13T12:13:57+00:00",
+      "date": "2026-12-13",
+      "duration": "8:36",
+      "url": "https://www.youtube.com/watch?v=i8bKpmkoeSA"
+    },
+    {
+      "id": "GbRArOv8RNE",
+      "title": "GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2",
+      "publishedAt": "2026-12-13T09:58:19+00:00",
+      "date": "2026-12-13",
+      "duration": "8:33",
+      "url": "https://www.youtube.com/watch?v=GbRArOv8RNE"
+    },
     {
       "id": "1ijCXICEpeM",
       "title": "GPT-6.3 Astra 值得换吗？拿上次返工的活试试｜Should You Switch from Claude to GPT-6.3?",
@@ -100,30 +124,6 @@
       "date": "2026-12-07",
       "duration": "3:05",
       "url": "https://www.youtube.com/watch?v=hXjy1qBDaCU"
-    },
-    {
-      "id": "EdYtlF6meF4",
-      "title": "從雲海飛到深空｜火箭升空、土星環與黑洞・每日奇觀 09",
-      "publishedAt": "2026-12-07T00:47:28+00:00",
-      "date": "2026-12-07",
-      "duration": "3:18",
-      "url": "https://www.youtube.com/watch?v=EdYtlF6meF4"
-    },
-    {
-      "id": "XWPjz7KzLQU",
-      "title": "Pillowfort × Claude Code｜只改一處，改完能交接嗎？",
-      "publishedAt": "2026-12-07T00:13:35+00:00",
-      "date": "2026-12-07",
-      "duration": "8:33",
-      "url": "https://www.youtube.com/watch?v=XWPjz7KzLQU"
-    },
-    {
-      "id": "GejV-k4eVpE",
-      "title": "MiniMax M4 真省錢嗎？｜能跑、能改、能交接才算完",
-      "publishedAt": "2026-12-06T11:20:56+00:00",
-      "date": "2026-12-06",
-      "duration": "8:31",
-      "url": "https://www.youtube.com/watch?v=GejV-k4eVpE"
     }
   ]
 }
