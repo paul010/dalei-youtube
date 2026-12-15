@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-15 | [Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?](episodes/2026-12/DCYmbwSzAd8.md) | 8:28 |
+| 12-15 | [GPT-6.3 和 Codex 做游戏，玩完还想再来一局吗？｜Would You Play an AI Game Twice?](episodes/2026-12/0Wf0W57l9g0.md) | 8:21 |
 | 12-14 | [GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?](episodes/2026-12/jXErQcPeciY.md) | 8:45 |
 | 12-13 | [GPT-6.3 Astra × Claude Fable 5.2｜AI 做完了，你怎么验？How to Check AI’s Work](episodes/2026-12/i8bKpmkoeSA.md) | 8:36 |
 | 12-13 | [GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2](episodes/2026-12/GbRArOv8RNE.md) | 8:33 |

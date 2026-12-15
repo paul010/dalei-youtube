@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-14T01:01:53+00:00",
+  "updatedAt": "2026-12-15T00:59:56+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "DCYmbwSzAd8",
+      "title": "Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?",
+      "publishedAt": "2026-12-14T22:19:31+00:00",
+      "date": "2026-12-15",
+      "duration": "8:28",
+      "url": "https://www.youtube.com/watch?v=DCYmbwSzAd8"
+    },
+    {
+      "id": "0Wf0W57l9g0",
+      "title": "GPT-6.3 和 Codex 做游戏，玩完还想再来一局吗？｜Would You Play an AI Game Twice?",
+      "publishedAt": "2026-12-14T22:18:50+00:00",
+      "date": "2026-12-15",
+      "duration": "8:21",
+      "url": "https://www.youtube.com/watch?v=0Wf0W57l9g0"
+    },
     {
       "id": "jXErQcPeciY",
       "title": "GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?",
@@ -108,22 +124,6 @@
       "date": "2026-12-08",
       "duration": "8:02",
       "url": "https://www.youtube.com/watch?v=Kkqd8xc-PsA"
-    },
-    {
-      "id": "sVbps-emt98",
-      "title": "兩段 AI 打戲，第二招接得上嗎？｜Astra Next × Opus Next 社群樣片",
-      "publishedAt": "2026-12-07T23:38:51+00:00",
-      "date": "2026-12-08",
-      "duration": "8:40",
-      "url": "https://www.youtube.com/watch?v=sVbps-emt98"
-    },
-    {
-      "id": "hXjy1qBDaCU",
-      "title": "Claude Code × GPT Image｜从地板风车到舞台节拍｜每日奇观 10",
-      "publishedAt": "2026-12-07T11:49:35+00:00",
-      "date": "2026-12-07",
-      "duration": "3:05",
-      "url": "https://www.youtube.com/watch?v=hXjy1qBDaCU"
     }
   ]
 }
