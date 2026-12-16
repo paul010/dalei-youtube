@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-15 | [AI 写代码能快 10 倍？Linus 现场澄清｜Linus Torvalds on the 10x AI Coding Claim｜每日奇观 18](episodes/2026-12/7QeaHCgx8sw.md) | 4:43 |
+| 12-15 | [ChatGPT Skydive 能替你剪片、发邮件，哪一下得自己来？｜Would You Let ChatGPT Hit Send?](episodes/2026-12/6iDrOvmxeaI.md) | 8:37 |
 | 12-15 | [Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?](episodes/2026-12/DCYmbwSzAd8.md) | 8:28 |
 | 12-15 | [GPT-6.3 和 Codex 做游戏，玩完还想再来一局吗？｜Would You Play an AI Game Twice?](episodes/2026-12/0Wf0W57l9g0.md) | 8:21 |
 | 12-14 | [GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?](episodes/2026-12/jXErQcPeciY.md) | 8:45 |
