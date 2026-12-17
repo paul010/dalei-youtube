@@ -2,9 +2,41 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-16T01:03:10+00:00",
+  "updatedAt": "2026-12-17T01:01:50+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "fpr3p6wHsmk",
+      "title": "剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot",
+      "publishedAt": "2026-12-16T23:21:54+00:00",
+      "date": "2026-12-17",
+      "duration": "8:01",
+      "url": "https://www.youtube.com/watch?v=fpr3p6wHsmk"
+    },
+    {
+      "id": "_jlep4ALdgQ",
+      "title": "Google Flow 只改一件衣服，AI 偷偷改了什么？｜Google Flow, Lyria 4 & Claude Code",
+      "publishedAt": "2026-12-16T10:47:12+00:00",
+      "date": "2026-12-16",
+      "duration": "9:07",
+      "url": "https://www.youtube.com/watch?v=_jlep4ALdgQ"
+    },
+    {
+      "id": "zeSeneY6J0A",
+      "title": "AI 都会写代码了，为什么还要带新人？｜Why Mentor New Coders in the Age of AI?｜每日奇观 19",
+      "publishedAt": "2026-12-16T07:30:54+00:00",
+      "date": "2026-12-16",
+      "duration": "3:50",
+      "url": "https://www.youtube.com/watch?v=zeSeneY6J0A"
+    },
+    {
+      "id": "SH-Z2ju4t_8",
+      "title": "DeepSeek V4.1 真赢了 Opus 5.5？五项跑分与 PPT 演示｜Kling 4.5 & ChatGPT Skydive",
+      "publishedAt": "2026-12-16T02:36:14+00:00",
+      "date": "2026-12-16",
+      "duration": "8:55",
+      "url": "https://www.youtube.com/watch?v=SH-Z2ju4t_8"
+    },
     {
       "id": "7QeaHCgx8sw",
       "title": "AI 写代码能快 10 倍？Linus 现场澄清｜Linus Torvalds on the 10x AI Coding Claim｜每日奇观 18",
@@ -92,38 +124,6 @@
       "date": "2026-12-11",
       "duration": "3:06",
       "url": "https://www.youtube.com/watch?v=1dGivEA_x5Q"
-    },
-    {
-      "id": "ygxbNx5_lWA",
-      "title": "从巨型厨房到月球｜AI Adventures from a Giant Kitchen to the Moon｜每日奇观 13",
-      "publishedAt": "2026-12-10T12:34:34+00:00",
-      "date": "2026-12-10",
-      "duration": "3:27",
-      "url": "https://www.youtube.com/watch?v=ygxbNx5_lWA"
-    },
-    {
-      "id": "97RlR-Ycvck",
-      "title": "海底骑车、浴场怪浪与冰火雷暴｜Underwater Ride, Bathhouse Wave & Fire vs Ice｜每日奇观 12",
-      "publishedAt": "2026-12-09T11:32:15+00:00",
-      "date": "2026-12-09",
-      "duration": "3:10",
-      "url": "https://www.youtube.com/watch?v=97RlR-Ycvck"
-    },
-    {
-      "id": "J1MhRCgKbL0",
-      "title": "Microsoft Agent 365｜本地 Agent 能查账，为什么存不下？",
-      "publishedAt": "2026-12-09T11:20:43+00:00",
-      "date": "2026-12-09",
-      "duration": "8:40",
-      "url": "https://www.youtube.com/watch?v=J1MhRCgKbL0"
-    },
-    {
-      "id": "50Fl26baXNI",
-      "title": "HappyWan 做的商品广告能交吗？先看摩卡壶倒出的第一滴",
-      "publishedAt": "2026-12-09T04:46:22+00:00",
-      "date": "2026-12-09",
-      "duration": "7:52",
-      "url": "https://www.youtube.com/watch?v=50Fl26baXNI"
     }
   ]
 }

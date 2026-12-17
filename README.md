@@ -66,6 +66,10 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-17 | [剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot](episodes/2026-12/fpr3p6wHsmk.md) | 8:01 |
+| 12-16 | [Google Flow 只改一件衣服，AI 偷偷改了什么？｜Google Flow, Lyria 4 & Claude Code](episodes/2026-12/_jlep4ALdgQ.md) | 9:07 |
+| 12-16 | [AI 都会写代码了，为什么还要带新人？｜Why Mentor New Coders in the Age of AI?｜每日奇观 19](episodes/2026-12/zeSeneY6J0A.md) | 3:50 |
+| 12-16 | [DeepSeek V4.1 真赢了 Opus 5.5？五项跑分与 PPT 演示｜Kling 4.5 & ChatGPT Skydive](episodes/2026-12/SH-Z2ju4t_8.md) | 8:55 |
 | 12-15 | [AI 写代码能快 10 倍？Linus 现场澄清｜Linus Torvalds on the 10x AI Coding Claim｜每日奇观 18](episodes/2026-12/7QeaHCgx8sw.md) | 4:43 |
 | 12-15 | [ChatGPT Skydive 能替你剪片、发邮件，哪一下得自己来？｜Would You Let ChatGPT Hit Send?](episodes/2026-12/6iDrOvmxeaI.md) | 8:37 |
 | 12-15 | [Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?](episodes/2026-12/DCYmbwSzAd8.md) | 8:28 |
