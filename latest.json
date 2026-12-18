@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-17T01:01:50+00:00",
+  "updatedAt": "2026-12-18T00:58:36+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "S4I00wC8ifo",
+      "title": "AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo",
+      "publishedAt": "2026-12-17T22:44:46+00:00",
+      "date": "2026-12-18",
+      "duration": "9:12",
+      "url": "https://www.youtube.com/watch?v=S4I00wC8ifo"
+    },
+    {
+      "id": "MATAci_3vKA",
+      "title": "Claude × Render 做投票网站，一个人能投两票吗？｜Can One User Vote Twice?",
+      "publishedAt": "2026-12-17T22:36:36+00:00",
+      "date": "2026-12-18",
+      "duration": "8:53",
+      "url": "https://www.youtube.com/watch?v=MATAci_3vKA"
+    },
     {
       "id": "fpr3p6wHsmk",
       "title": "剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot",
@@ -108,22 +124,6 @@
       "date": "2026-12-12",
       "duration": "8:32",
       "url": "https://www.youtube.com/watch?v=CxYBO9GQ4cs"
-    },
-    {
-      "id": "AX946rssHnw",
-      "title": "GPT-6.3 Astra 怎么从 40 分钟录屏里找出那两秒？｜How Astra Finds the Moment That Matters",
-      "publishedAt": "2026-12-12T07:02:43+00:00",
-      "date": "2026-12-12",
-      "duration": "8:03",
-      "url": "https://www.youtube.com/watch?v=AX946rssHnw"
-    },
-    {
-      "id": "1dGivEA_x5Q",
-      "title": "AI 城市入夜后：霓虹追车、午夜舞台与纸城｜After Dark: AI Animated Worlds｜每日奇观 14",
-      "publishedAt": "2026-12-11T13:14:41+00:00",
-      "date": "2026-12-11",
-      "duration": "3:06",
-      "url": "https://www.youtube.com/watch?v=1dGivEA_x5Q"
     }
   ]
 }

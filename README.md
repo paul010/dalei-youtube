@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-18 | [AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo](episodes/2026-12/S4I00wC8ifo.md) | 9:12 |
+| 12-18 | [Claude × Render 做投票网站，一个人能投两票吗？｜Can One User Vote Twice?](episodes/2026-12/MATAci_3vKA.md) | 8:53 |
 | 12-17 | [剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot](episodes/2026-12/fpr3p6wHsmk.md) | 8:01 |
 | 12-16 | [Google Flow 只改一件衣服，AI 偷偷改了什么？｜Google Flow, Lyria 4 & Claude Code](episodes/2026-12/_jlep4ALdgQ.md) | 9:07 |
 | 12-16 | [AI 都会写代码了，为什么还要带新人？｜Why Mentor New Coders in the Age of AI?｜每日奇观 19](episodes/2026-12/zeSeneY6J0A.md) | 3:50 |
