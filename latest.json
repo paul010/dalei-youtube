@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-18T00:58:36+00:00",
+  "updatedAt": "2026-12-19T01:05:39+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "ZEFieW_e9WI",
+      "title": "ChatGPT 插件说成功了，活儿真干完了吗？｜Did the ChatGPT Plugin Actually Finish the Job?",
+      "publishedAt": "2026-12-18T14:02:49+00:00",
+      "date": "2026-12-18",
+      "duration": "8:37",
+      "url": "https://www.youtube.com/watch?v=ZEFieW_e9WI"
+    },
+    {
+      "id": "odPKr-qUmZk",
+      "title": "AI 替你订机票，谁准它用公司账户付款？｜Can AI Pay for Your Flight?｜每日奇观 21",
+      "publishedAt": "2026-12-18T12:08:31+00:00",
+      "date": "2026-12-18",
+      "duration": "4:14",
+      "url": "https://www.youtube.com/watch?v=odPKr-qUmZk"
+    },
+    {
+      "id": "pd1VCbHNKHo",
+      "title": "四个 AI 查一张表，怎么比一个还慢？｜How Hydra and GLM Split the Work",
+      "publishedAt": "2026-12-18T05:13:35+00:00",
+      "date": "2026-12-18",
+      "duration": "8:25",
+      "url": "https://www.youtube.com/watch?v=pd1VCbHNKHo"
+    },
     {
       "id": "S4I00wC8ifo",
       "title": "AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo",
@@ -100,30 +124,6 @@
       "date": "2026-12-13",
       "duration": "8:36",
       "url": "https://www.youtube.com/watch?v=i8bKpmkoeSA"
-    },
-    {
-      "id": "GbRArOv8RNE",
-      "title": "GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2",
-      "publishedAt": "2026-12-13T09:58:19+00:00",
-      "date": "2026-12-13",
-      "duration": "8:33",
-      "url": "https://www.youtube.com/watch?v=GbRArOv8RNE"
-    },
-    {
-      "id": "1ijCXICEpeM",
-      "title": "GPT-6.3 Astra 值得换吗？拿上次返工的活试试｜Should You Switch from Claude to GPT-6.3?",
-      "publishedAt": "2026-12-12T10:27:52+00:00",
-      "date": "2026-12-12",
-      "duration": "9:32",
-      "url": "https://www.youtube.com/watch?v=1ijCXICEpeM"
-    },
-    {
-      "id": "CxYBO9GQ4cs",
-      "title": "Claude Model 7 × Gemini，AI 做完了，你能接着改吗？｜Can You Edit What AI Delivers?",
-      "publishedAt": "2026-12-12T07:02:56+00:00",
-      "date": "2026-12-12",
-      "duration": "8:32",
-      "url": "https://www.youtube.com/watch?v=CxYBO9GQ4cs"
     }
   ]
 }

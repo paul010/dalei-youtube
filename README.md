@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-18 | [ChatGPT 插件说成功了，活儿真干完了吗？｜Did the ChatGPT Plugin Actually Finish the Job?](episodes/2026-12/ZEFieW_e9WI.md) | 8:37 |
+| 12-18 | [AI 替你订机票，谁准它用公司账户付款？｜Can AI Pay for Your Flight?｜每日奇观 21](episodes/2026-12/odPKr-qUmZk.md) | 4:14 |
+| 12-18 | [四个 AI 查一张表，怎么比一个还慢？｜How Hydra and GLM Split the Work](episodes/2026-12/pd1VCbHNKHo.md) | 8:25 |
 | 12-18 | [AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo](episodes/2026-12/S4I00wC8ifo.md) | 9:12 |
 | 12-18 | [Claude × Render 做投票网站，一个人能投两票吗？｜Can One User Vote Twice?](episodes/2026-12/MATAci_3vKA.md) | 8:53 |
 | 12-17 | [剪 AI 动画，该切还是再等等？同样 6 秒，我剪了两版｜When to Cut and When to Hold a Shot](episodes/2026-12/fpr3p6wHsmk.md) | 8:01 |
