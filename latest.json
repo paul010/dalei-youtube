@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-19T01:05:39+00:00",
+  "updatedAt": "2026-12-20T00:56:31+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
     {
-      "id": "ZEFieW_e9WI",
-      "title": "ChatGPT 插件说成功了，活儿真干完了吗？｜Did the ChatGPT Plugin Actually Finish the Job?",
-      "publishedAt": "2026-12-18T14:02:49+00:00",
-      "date": "2026-12-18",
-      "duration": "8:37",
-      "url": "https://www.youtube.com/watch?v=ZEFieW_e9WI"
+      "id": "Amxgl35_IBg",
+      "title": "GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?",
+      "publishedAt": "2026-12-19T04:25:33+00:00",
+      "date": "2026-12-19",
+      "duration": "4:50",
+      "url": "https://www.youtube.com/watch?v=Amxgl35_IBg"
     },
     {
-      "id": "odPKr-qUmZk",
-      "title": "AI 替你订机票，谁准它用公司账户付款？｜Can AI Pay for Your Flight?｜每日奇观 21",
-      "publishedAt": "2026-12-18T12:08:31+00:00",
-      "date": "2026-12-18",
-      "duration": "4:14",
-      "url": "https://www.youtube.com/watch?v=odPKr-qUmZk"
+      "id": "a4oh20_oSgE",
+      "title": "Gemini Helium 单价便宜一半，算上返工还省吗？｜Helium vs Neon: Does Rework Eat the Savings?",
+      "publishedAt": "2026-12-19T03:19:06+00:00",
+      "date": "2026-12-19",
+      "duration": "8:36",
+      "url": "https://www.youtube.com/watch?v=a4oh20_oSgE"
     },
     {
       "id": "pd1VCbHNKHo",
@@ -52,14 +52,6 @@
       "date": "2026-12-17",
       "duration": "8:01",
       "url": "https://www.youtube.com/watch?v=fpr3p6wHsmk"
-    },
-    {
-      "id": "_jlep4ALdgQ",
-      "title": "Google Flow 只改一件衣服，AI 偷偷改了什么？｜Google Flow, Lyria 4 & Claude Code",
-      "publishedAt": "2026-12-16T10:47:12+00:00",
-      "date": "2026-12-16",
-      "duration": "9:07",
-      "url": "https://www.youtube.com/watch?v=_jlep4ALdgQ"
     },
     {
       "id": "zeSeneY6J0A",
@@ -124,6 +116,14 @@
       "date": "2026-12-13",
       "duration": "8:36",
       "url": "https://www.youtube.com/watch?v=i8bKpmkoeSA"
+    },
+    {
+      "id": "GbRArOv8RNE",
+      "title": "GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2",
+      "publishedAt": "2026-12-13T09:58:19+00:00",
+      "date": "2026-12-13",
+      "duration": "8:33",
+      "url": "https://www.youtube.com/watch?v=GbRArOv8RNE"
     }
   ]
 }

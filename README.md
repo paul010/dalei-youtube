@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-19 | [GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?](episodes/2026-12/Amxgl35_IBg.md) | 4:50 |
+| 12-19 | [Gemini Helium 单价便宜一半，算上返工还省吗？｜Helium vs Neon: Does Rework Eat the Savings?](episodes/2026-12/a4oh20_oSgE.md) | 8:36 |
 | 12-18 | [ChatGPT 插件说成功了，活儿真干完了吗？｜Did the ChatGPT Plugin Actually Finish the Job?](episodes/2026-12/ZEFieW_e9WI.md) | 8:37 |
 | 12-18 | [AI 替你订机票，谁准它用公司账户付款？｜Can AI Pay for Your Flight?｜每日奇观 21](episodes/2026-12/odPKr-qUmZk.md) | 4:14 |
 | 12-18 | [四个 AI 查一张表，怎么比一个还慢？｜How Hydra and GLM Split the Work](episodes/2026-12/pd1VCbHNKHo.md) | 8:25 |
