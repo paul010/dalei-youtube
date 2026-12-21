@@ -66,6 +66,11 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-21 | [说了两遍“明天”，AI 转写该留几个？｜Cohere Transcribe 2 Nano on Mac](episodes/2026-12/lGan8_ZWM7U.md) | 8:57 |
+| 12-21 | [选 GPT、Claude 还是本地 AI？先问这三句｜3 Questions Before You Pick an AI Tool](episodes/2026-12/xNcc-zzxrEE.md) | 9:09 |
+| 12-20 | [两个包子挤地铁，谁先被挤扁？｜AI Rush Hour & Three More Shorts · 每日奇观 23](episodes/2026-12/r-fTF4FAL4w.md) | 3:11 |
+| 12-20 | [静音键全亮了，鼓怎么还响？｜Muse Glimmer 1.5 vs Qwen4: Which Would I Trust?](episodes/2026-12/Q7qlxIq8f94.md) | 8:40 |
+| 12-20 | [做动画非得用最贵的 AI 吗？从纸鹈鹕到 GPT-Live 倒计时｜Is the Pricier AI Worth It?](episodes/2026-12/l3NkHlL2Tps.md) | 15:06 |
 | 12-19 | [GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?](episodes/2026-12/Amxgl35_IBg.md) | 4:50 |
 | 12-19 | [Gemini Helium 单价便宜一半，算上返工还省吗？｜Helium vs Neon: Does Rework Eat the Savings?](episodes/2026-12/a4oh20_oSgE.md) | 8:36 |
 | 12-18 | [ChatGPT 插件说成功了，活儿真干完了吗？｜Did the ChatGPT Plugin Actually Finish the Job?](episodes/2026-12/ZEFieW_e9WI.md) | 8:37 |

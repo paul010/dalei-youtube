@@ -2,9 +2,49 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-20T00:56:31+00:00",
+  "updatedAt": "2026-12-21T00:57:09+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "lGan8_ZWM7U",
+      "title": "说了两遍“明天”，AI 转写该留几个？｜Cohere Transcribe 2 Nano on Mac",
+      "publishedAt": "2026-12-21T00:16:50+00:00",
+      "date": "2026-12-21",
+      "duration": "8:57",
+      "url": "https://www.youtube.com/watch?v=lGan8_ZWM7U"
+    },
+    {
+      "id": "xNcc-zzxrEE",
+      "title": "选 GPT、Claude 还是本地 AI？先问这三句｜3 Questions Before You Pick an AI Tool",
+      "publishedAt": "2026-12-20T21:59:50+00:00",
+      "date": "2026-12-21",
+      "duration": "9:09",
+      "url": "https://www.youtube.com/watch?v=xNcc-zzxrEE"
+    },
+    {
+      "id": "r-fTF4FAL4w",
+      "title": "两个包子挤地铁，谁先被挤扁？｜AI Rush Hour & Three More Shorts · 每日奇观 23",
+      "publishedAt": "2026-12-20T11:06:47+00:00",
+      "date": "2026-12-20",
+      "duration": "3:11",
+      "url": "https://www.youtube.com/watch?v=r-fTF4FAL4w"
+    },
+    {
+      "id": "Q7qlxIq8f94",
+      "title": "静音键全亮了，鼓怎么还响？｜Muse Glimmer 1.5 vs Qwen4: Which Would I Trust?",
+      "publishedAt": "2026-12-20T10:06:08+00:00",
+      "date": "2026-12-20",
+      "duration": "8:40",
+      "url": "https://www.youtube.com/watch?v=Q7qlxIq8f94"
+    },
+    {
+      "id": "l3NkHlL2Tps",
+      "title": "做动画非得用最贵的 AI 吗？从纸鹈鹕到 GPT-Live 倒计时｜Is the Pricier AI Worth It?",
+      "publishedAt": "2026-12-20T08:43:35+00:00",
+      "date": "2026-12-20",
+      "duration": "15:06",
+      "url": "https://www.youtube.com/watch?v=l3NkHlL2Tps"
+    },
     {
       "id": "Amxgl35_IBg",
       "title": "GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?",
@@ -84,46 +124,6 @@
       "date": "2026-12-15",
       "duration": "8:37",
       "url": "https://www.youtube.com/watch?v=6iDrOvmxeaI"
-    },
-    {
-      "id": "DCYmbwSzAd8",
-      "title": "Haru 122B 聊火锅像真人，一句“先别订”，AI 能听懂吗？｜Can You Interrupt Haru Voice AI?",
-      "publishedAt": "2026-12-14T22:19:31+00:00",
-      "date": "2026-12-15",
-      "duration": "8:28",
-      "url": "https://www.youtube.com/watch?v=DCYmbwSzAd8"
-    },
-    {
-      "id": "0Wf0W57l9g0",
-      "title": "GPT-6.3 和 Codex 做游戏，玩完还想再来一局吗？｜Would You Play an AI Game Twice?",
-      "publishedAt": "2026-12-14T22:18:50+00:00",
-      "date": "2026-12-15",
-      "duration": "8:21",
-      "url": "https://www.youtube.com/watch?v=0Wf0W57l9g0"
-    },
-    {
-      "id": "jXErQcPeciY",
-      "title": "GPT-6.3 Astra 做一条船等了 40 分钟，值吗？｜Is AI Worth the Wait?",
-      "publishedAt": "2026-12-13T23:53:09+00:00",
-      "date": "2026-12-14",
-      "duration": "8:45",
-      "url": "https://www.youtube.com/watch?v=jXErQcPeciY"
-    },
-    {
-      "id": "i8bKpmkoeSA",
-      "title": "GPT-6.3 Astra × Claude Fable 5.2｜AI 做完了，你怎么验？How to Check AI’s Work",
-      "publishedAt": "2026-12-13T12:13:57+00:00",
-      "date": "2026-12-13",
-      "duration": "8:36",
-      "url": "https://www.youtube.com/watch?v=i8bKpmkoeSA"
-    },
-    {
-      "id": "GbRArOv8RNE",
-      "title": "GPT-6.3 Astra 值得换吗？一个名额，两人都报名成功｜GPT-6.3 vs Claude Fable 5.2",
-      "publishedAt": "2026-12-13T09:58:19+00:00",
-      "date": "2026-12-13",
-      "duration": "8:33",
-      "url": "https://www.youtube.com/watch?v=GbRArOv8RNE"
     }
   ]
 }
