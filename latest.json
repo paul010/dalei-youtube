@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-21T00:57:09+00:00",
+  "updatedAt": "2026-12-22T01:04:32+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "4A2GiqiCLNI",
+      "title": "一击，世界变色！Kling 4.5 动作短片｜One Hit Changes Everything｜每日奇观 24",
+      "publishedAt": "2026-12-21T12:19:59+00:00",
+      "date": "2026-12-21",
+      "duration": "3:09",
+      "url": "https://www.youtube.com/watch?v=4A2GiqiCLNI"
+    },
+    {
+      "id": "aL33fbo79hg",
+      "title": "OpenAI 让 AI 优化芯片，它们怎么忙着筹备婚礼？｜Inside the EIM1 Agent Experiment",
+      "publishedAt": "2026-12-21T10:38:17+00:00",
+      "date": "2026-12-21",
+      "duration": "9:32",
+      "url": "https://www.youtube.com/watch?v=aL33fbo79hg"
+    },
+    {
+      "id": "WPL8qzbqmyo",
+      "title": "孩子要走，你拦吗？读黑塞《悉达多》｜Siddhartha by Hermann Hesse",
+      "publishedAt": "2026-12-21T09:08:19+00:00",
+      "date": "2026-12-21",
+      "duration": "7:07",
+      "url": "https://www.youtube.com/watch?v=WPL8qzbqmyo"
+    },
     {
       "id": "lGan8_ZWM7U",
       "title": "说了两遍“明天”，AI 转写该留几个？｜Cohere Transcribe 2 Nano on Mac",
@@ -100,30 +124,6 @@
       "date": "2026-12-16",
       "duration": "3:50",
       "url": "https://www.youtube.com/watch?v=zeSeneY6J0A"
-    },
-    {
-      "id": "SH-Z2ju4t_8",
-      "title": "DeepSeek V4.1 真赢了 Opus 5.5？五项跑分与 PPT 演示｜Kling 4.5 & ChatGPT Skydive",
-      "publishedAt": "2026-12-16T02:36:14+00:00",
-      "date": "2026-12-16",
-      "duration": "8:55",
-      "url": "https://www.youtube.com/watch?v=SH-Z2ju4t_8"
-    },
-    {
-      "id": "7QeaHCgx8sw",
-      "title": "AI 写代码能快 10 倍？Linus 现场澄清｜Linus Torvalds on the 10x AI Coding Claim｜每日奇观 18",
-      "publishedAt": "2026-12-15T11:38:17+00:00",
-      "date": "2026-12-15",
-      "duration": "4:43",
-      "url": "https://www.youtube.com/watch?v=7QeaHCgx8sw"
-    },
-    {
-      "id": "6iDrOvmxeaI",
-      "title": "ChatGPT Skydive 能替你剪片、发邮件，哪一下得自己来？｜Would You Let ChatGPT Hit Send?",
-      "publishedAt": "2026-12-15T04:36:18+00:00",
-      "date": "2026-12-15",
-      "duration": "8:37",
-      "url": "https://www.youtube.com/watch?v=6iDrOvmxeaI"
     }
   ]
 }

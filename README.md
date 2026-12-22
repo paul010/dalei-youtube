@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-21 | [一击，世界变色！Kling 4.5 动作短片｜One Hit Changes Everything｜每日奇观 24](episodes/2026-12/4A2GiqiCLNI.md) | 3:09 |
+| 12-21 | [OpenAI 让 AI 优化芯片，它们怎么忙着筹备婚礼？｜Inside the EIM1 Agent Experiment](episodes/2026-12/aL33fbo79hg.md) | 9:32 |
+| 12-21 | [孩子要走，你拦吗？读黑塞《悉达多》｜Siddhartha by Hermann Hesse](episodes/2026-12/WPL8qzbqmyo.md) | 7:07 |
 | 12-21 | [说了两遍“明天”，AI 转写该留几个？｜Cohere Transcribe 2 Nano on Mac](episodes/2026-12/lGan8_ZWM7U.md) | 8:57 |
 | 12-21 | [选 GPT、Claude 还是本地 AI？先问这三句｜3 Questions Before You Pick an AI Tool](episodes/2026-12/xNcc-zzxrEE.md) | 9:09 |
 | 12-20 | [两个包子挤地铁，谁先被挤扁？｜AI Rush Hour & Three More Shorts · 每日奇观 23](episodes/2026-12/r-fTF4FAL4w.md) | 3:11 |
