@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-23 | [OpenAI GPT 新功能实录｜AI 改完了，怎么验？ How Do We Verify an AI Fix?](episodes/2026-12/7VmQFGzdAL0.md) | 8:51 |
+| 12-22 | [OpenAI Voyager｜只改雨量，其他别动？Can AI Edit Just One Thing?](episodes/2026-12/X83iqV2_ulU.md) | 10:05 |
+| 12-22 | [林间一战，下一秒闯入山海｜Kling & Seedance 2.6 AI Showcase · 每日奇观 25](episodes/2026-12/uwUES8u2SXo.md) | 3:46 |
 | 12-21 | [一击，世界变色！Kling 4.5 动作短片｜One Hit Changes Everything｜每日奇观 24](episodes/2026-12/4A2GiqiCLNI.md) | 3:09 |
 | 12-21 | [OpenAI 让 AI 优化芯片，它们怎么忙着筹备婚礼？｜Inside the EIM1 Agent Experiment](episodes/2026-12/aL33fbo79hg.md) | 9:32 |
 | 12-21 | [孩子要走，你拦吗？读黑塞《悉达多》｜Siddhartha by Hermann Hesse](episodes/2026-12/WPL8qzbqmyo.md) | 7:07 |
