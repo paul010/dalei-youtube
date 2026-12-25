@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-23T01:00:55+00:00",
+  "updatedAt": "2026-12-25T01:02:15+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "kcTKFCFyLEg",
+      "title": "GPT-Ada vs Claude Opus 5.6｜飞蛾和大字，你先看谁？ | Which Shot Tells the Story?",
+      "publishedAt": "2026-12-24T22:07:27+00:00",
+      "date": "2026-12-25",
+      "duration": "10:12",
+      "url": "https://www.youtube.com/watch?v=kcTKFCFyLEg"
+    },
+    {
+      "id": "Mc4JTXFqWv4",
+      "title": "Claude Code 改完了，怎么知道真修好了？｜How to Verify an AI Fix",
+      "publishedAt": "2026-12-24T03:37:26+00:00",
+      "date": "2026-12-24",
+      "duration": "10:11",
+      "url": "https://www.youtube.com/watch?v=Mc4JTXFqWv4"
+    },
+    {
+      "id": "C1UpVnNznOI",
+      "title": "Claude Opus 5.6 vs GPT-6.3 Astra｜两次都选 B，为什么换了赢家？ Two Blind Picks",
+      "publishedAt": "2026-12-24T03:35:23+00:00",
+      "date": "2026-12-24",
+      "duration": "10:08",
+      "url": "https://www.youtube.com/watch?v=C1UpVnNznOI"
+    },
     {
       "id": "7VmQFGzdAL0",
       "title": "OpenAI GPT 新功能实录｜AI 改完了，怎么验？ How Do We Verify an AI Fix?",
@@ -100,30 +124,6 @@
       "date": "2026-12-19",
       "duration": "4:50",
       "url": "https://www.youtube.com/watch?v=Amxgl35_IBg"
-    },
-    {
-      "id": "a4oh20_oSgE",
-      "title": "Gemini Helium 单价便宜一半，算上返工还省吗？｜Helium vs Neon: Does Rework Eat the Savings?",
-      "publishedAt": "2026-12-19T03:19:06+00:00",
-      "date": "2026-12-19",
-      "duration": "8:36",
-      "url": "https://www.youtube.com/watch?v=a4oh20_oSgE"
-    },
-    {
-      "id": "pd1VCbHNKHo",
-      "title": "四个 AI 查一张表，怎么比一个还慢？｜How Hydra and GLM Split the Work",
-      "publishedAt": "2026-12-18T05:13:35+00:00",
-      "date": "2026-12-18",
-      "duration": "8:25",
-      "url": "https://www.youtube.com/watch?v=pd1VCbHNKHo"
-    },
-    {
-      "id": "S4I00wC8ifo",
-      "title": "AI 说做好了，我再看五秒｜Why I Watch 5 More Seconds of an AI Demo",
-      "publishedAt": "2026-12-17T22:44:46+00:00",
-      "date": "2026-12-18",
-      "duration": "9:12",
-      "url": "https://www.youtube.com/watch?v=S4I00wC8ifo"
     }
   ]
 }

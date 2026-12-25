@@ -66,6 +66,9 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-25 | [GPT-Ada vs Claude Opus 5.6｜飞蛾和大字，你先看谁？ &#124; Which Shot Tells the Story?](episodes/2026-12/kcTKFCFyLEg.md) | 10:12 |
+| 12-24 | [Claude Code 改完了，怎么知道真修好了？｜How to Verify an AI Fix](episodes/2026-12/Mc4JTXFqWv4.md) | 10:11 |
+| 12-24 | [Claude Opus 5.6 vs GPT-6.3 Astra｜两次都选 B，为什么换了赢家？ Two Blind Picks](episodes/2026-12/C1UpVnNznOI.md) | 10:08 |
 | 12-23 | [OpenAI GPT 新功能实录｜AI 改完了，怎么验？ How Do We Verify an AI Fix?](episodes/2026-12/7VmQFGzdAL0.md) | 8:51 |
 | 12-22 | [OpenAI Voyager｜只改雨量，其他别动？Can AI Edit Just One Thing?](episodes/2026-12/X83iqV2_ulU.md) | 10:05 |
 | 12-22 | [林间一战，下一秒闯入山海｜Kling & Seedance 2.6 AI Showcase · 每日奇观 25](episodes/2026-12/uwUES8u2SXo.md) | 3:46 |
