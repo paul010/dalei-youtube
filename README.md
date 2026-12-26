@@ -66,6 +66,7 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-26 | [17 个 AI，怎么配出至少 71 对？｜How 17 AI Agents Formed 71+ Pairs](episodes/2026-12/w2eSVV9sD6A.md) | 10:16 |
 | 12-25 | [1906 年旧金山街头，AI 配上声音后，你先看到了谁？｜How AI Sound Changes What We See](episodes/2026-12/sSKP7YhwAl8.md) | 10:05 |
 | 12-25 | [AI 赛车只够改一刀，我先关掉渲染｜Why I Watch the Gray Model First](episodes/2026-12/tA8jFYTT7DE.md) | 10:40 |
 | 12-25 | [GPT-Ada vs Claude Opus 5.6｜飞蛾和大字，你先看谁？ &#124; Which Shot Tells the Story?](episodes/2026-12/kcTKFCFyLEg.md) | 10:12 |
