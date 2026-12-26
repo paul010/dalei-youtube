@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "channelId": "UCk9tu0mFtXj_rOEfIncxuJQ",
   "source": "https://www.youtube.com/@dalei2025/videos",
-  "updatedAt": "2026-12-25T01:02:15+00:00",
+  "updatedAt": "2026-12-26T01:01:23+00:00",
   "dateTimezone": "Asia/Shanghai",
   "videos": [
+    {
+      "id": "sSKP7YhwAl8",
+      "title": "1906 年旧金山街头，AI 配上声音后，你先看到了谁？｜How AI Sound Changes What We See",
+      "publishedAt": "2026-12-25T11:09:42+00:00",
+      "date": "2026-12-25",
+      "duration": "10:05",
+      "url": "https://www.youtube.com/watch?v=sSKP7YhwAl8"
+    },
+    {
+      "id": "tA8jFYTT7DE",
+      "title": "AI 赛车只够改一刀，我先关掉渲染｜Why I Watch the Gray Model First",
+      "publishedAt": "2026-12-25T07:24:06+00:00",
+      "date": "2026-12-25",
+      "duration": "10:40",
+      "url": "https://www.youtube.com/watch?v=tA8jFYTT7DE"
+    },
     {
       "id": "kcTKFCFyLEg",
       "title": "GPT-Ada vs Claude Opus 5.6｜飞蛾和大字，你先看谁？ | Which Shot Tells the Story?",
@@ -108,22 +124,6 @@
       "date": "2026-12-20",
       "duration": "8:40",
       "url": "https://www.youtube.com/watch?v=Q7qlxIq8f94"
-    },
-    {
-      "id": "l3NkHlL2Tps",
-      "title": "做动画非得用最贵的 AI 吗？从纸鹈鹕到 GPT-Live 倒计时｜Is the Pricier AI Worth It?",
-      "publishedAt": "2026-12-20T08:43:35+00:00",
-      "date": "2026-12-20",
-      "duration": "15:06",
-      "url": "https://www.youtube.com/watch?v=l3NkHlL2Tps"
-    },
-    {
-      "id": "Amxgl35_IBg",
-      "title": "GPT-Live-1.2 能看懂倒计时，剪刘海敢听它的吗？｜Would You Let AI Guide Your Haircut?",
-      "publishedAt": "2026-12-19T04:25:33+00:00",
-      "date": "2026-12-19",
-      "duration": "4:50",
-      "url": "https://www.youtube.com/watch?v=Amxgl35_IBg"
     }
   ]
 }

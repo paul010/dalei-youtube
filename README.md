@@ -66,6 +66,8 @@ Total output lines: 620
 #### 12月
 | 日期 | 标题 | 时长 |
 |------|------|------|
+| 12-25 | [1906 年旧金山街头，AI 配上声音后，你先看到了谁？｜How AI Sound Changes What We See](episodes/2026-12/sSKP7YhwAl8.md) | 10:05 |
+| 12-25 | [AI 赛车只够改一刀，我先关掉渲染｜Why I Watch the Gray Model First](episodes/2026-12/tA8jFYTT7DE.md) | 10:40 |
 | 12-25 | [GPT-Ada vs Claude Opus 5.6｜飞蛾和大字，你先看谁？ &#124; Which Shot Tells the Story?](episodes/2026-12/kcTKFCFyLEg.md) | 10:12 |
 | 12-24 | [Claude Code 改完了，怎么知道真修好了？｜How to Verify an AI Fix](episodes/2026-12/Mc4JTXFqWv4.md) | 10:11 |
 | 12-24 | [Claude Opus 5.6 vs GPT-6.3 Astra｜两次都选 B，为什么换了赢家？ Two Blind Picks](episodes/2026-12/C1UpVnNznOI.md) | 10:08 |
